@@ -334,3 +334,15 @@ body.minimal-homepage .site-header{flex-shrink:0}
 .rocket-v2-cad .cad-poster{object-fit:contain}
 .rocket-v2-cad-note{font-size:13px;color:#989898;line-height:1.6;margin:0}
 @media(max-width:700px){.rocket-v2-cad-heading{align-items:start;flex-direction:column;gap:8px}.rocket-v2-cad-heading>span{padding:0}.rocket-v2-cad .cad-stage{height:520px}}
+
+/* Portfolio refinement: compact headings and consistent project status. */
+.case-header h1{font-size:clamp(55px,7.5vw,108px);overflow-wrap:anywhere}
+.archive-status{display:block;color:var(--muted);font-size:11px;letter-spacing:.035em;margin:0 0 8px}
+.exp-description a,.exp-entry>p a{color:var(--orange);text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:750px){.case-header h1{font-size:clamp(40px,10vw,75px)}}
+
+.portfolio-facts{margin-block:0 32px;border-block:1px solid var(--line)}
+.portfolio-facts .project-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px 28px;padding:18px 0}
+.portfolio-facts .project-facts div{padding:8px 0;border:0;min-width:0}
+.portfolio-facts .project-facts dd{font-size:clamp(1.2rem,2.5vw,1.9rem);overflow-wrap:anywhere}
+@media(max-width:480px){.portfolio-facts .project-facts{gap:4px 16px;grid-template-columns:repeat(2,minmax(0,1fr))}}
