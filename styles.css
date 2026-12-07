@@ -456,3 +456,18 @@ body.minimal-homepage .site-header{flex-shrink:0}
   .rc-car-facts .project-facts > div{grid-template-rows:1.3em auto}
   .rc-car-facts .project-facts dd{white-space:nowrap}
 }
+
+/* Keep the header links on one visual baseline, with a consistent text-link treatment. */
+.nav-desktop a{
+  position:relative;
+  line-height:1.4;
+  text-decoration:underline;
+  text-decoration-color:#555;
+  text-underline-offset:.35em;
+}
+.nav-desktop a.active,.nav-desktop a:hover{
+  text-decoration-color:var(--orange);
+}
+.nav-desktop a.active:after{display:none}
+.nav-desktop{gap:clamp(18px,2.5vw,38px)}
+.nav-mobile a{text-decoration:underline;text-decoration-color:#555;text-underline-offset:.3em}
