@@ -118,18 +118,9 @@
   const index = sequence.findIndex(([id]) => id === slug);
   if (index < 0) return;
   const number = i => String(i + 1).padStart(2, '0');
-  const next = (index + 1) % sequence.length;
   back.textContent = `${number(index)} / ${String(sequence.length).padStart(2, '0')}`;
-  const label = document.querySelector('.case-next .overline');
-  const link = document.querySelector('.case-next a');
-  if (label) label.textContent = `NEXT PROJECT · ${number(next)}`;
-  if (link) {
-    link.setAttribute('href', `${sequence[next][0]}.html`);
-    const arrow = document.createElement('span');
-    arrow.setAttribute('aria-hidden', 'true');
-    arrow.textContent = '↗';
-    link.replaceChildren(document.createTextNode(`${sequence[next][1]} `), arrow);
-  }
+  // Static previous and next navigation is generated in each case-study page.
+  // Leave these links intact so navigation also works without JavaScript.
 })();
 
 
