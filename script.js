@@ -133,7 +133,7 @@
 })();
 
 
-// Engineering timelines for every case study. Insert before next-project navigation.
+// Engineering timelines for every case study. Show the project outcome, then development history.
 (() => {
   const timelines = {
   "level-one-rocket": [
@@ -834,10 +834,6 @@
         "Standing quadruped with on-board electronics and exposed wiring."
       ],
       [
-        "dog-sensor-stack.webp",
-        "Quadruped with ultrasonic sensing and additional sensor modules."
-      ],
-      [
         "development-125339.mp4",
         "Quadruped wiring and electronics during development."
       ],
@@ -943,6 +939,10 @@
   },
   "gearbox": {
     "Week 8": [
+      [
+        "dog-sensor-stack.webp",
+        "Initial SolidWorks gearbox layout, showing the early transmission configuration."
+      ],
       [
         "gearbox-transmission-cad.webp",
         "SolidWorks transmission assembly showing gears and shaft arrangement."
@@ -1117,5 +1117,32 @@
     }
     block.append(list);section.append(block);
   }
-  anchor.before(section);
+  // Keep the current physical result above the timeline. Existing CAD and
+  // detailed case-study sections remain available immediately below it.
+  const main = document.getElementById('main');
+  const cad = main?.querySelector(':scope > .cad-viewer');
+  const hero = main?.querySelector(':scope > .case-image');
+  const currentResults = {
+    'gearbox': ['../assets/gearbox-workbench.webp','Physical gearbox prototype on the workbench.'],
+    'mirage': ['../photos/mirage-assembled-dec.webp','Mirage physical prototype during propulsion and electronics integration.'],
+    'rc-car': ['../photos/rc-car-v2-chassis-dec.webp','V2.1 physical prototype; V2.2 with revised steering is in production.']
+  };
+  const result = currentResults[slug];
+  if (result && cad) {
+    const outcome = make('section','shell case-image');
+    const fig = make('figure','case-hero-media');
+    const img = make('img');
+    img.src=result[0]; img.alt=result[1]; img.decoding='async';
+    fig.append(img,make('figcaption','',result[1]));
+    outcome.append(fig);
+    cad.before(outcome,section);
+  } else if (hero) {
+    hero.after(section);
+  } else if (cad) {
+    cad.after(section);
+  } else {
+    const facts = main?.querySelector(':scope > .portfolio-facts') || main?.querySelector(':scope > .case-header');
+    if(facts) facts.after(section);
+    else anchor.before(section);
+  }
 })();
