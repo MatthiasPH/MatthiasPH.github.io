@@ -542,3 +542,37 @@ body.minimal-homepage .site-header{flex-shrink:0}
   .case-next .case-nav-name {font-size: 16px}
   .case-next .case-nav-arrow {font-size: 18px}
 }
+
+/* Experience: bold monochrome editorial hierarchy, with restrained brand accents. */
+.experience-page .archive-head{padding-bottom:clamp(24px,4vw,52px)}
+.experience-page .archive-head h1{margin-top:0}
+.experience-page .exp-layout{padding-top:0;padding-bottom:clamp(36px,6vw,80px)}
+.experience-page .exp-group{display:block;border-top:3px solid #f3f3f3;padding:clamp(32px,5vw,64px) 0 clamp(40px,6vw,80px)}
+.experience-page .exp-label{margin-bottom:28px}
+.experience-page .exp-label h2{color:#f3f3f3;font-size:clamp(30px,4vw,55px);font-weight:750;line-height:1.12;letter-spacing:-.055em;margin:0}
+.experience-page .exp-intro{max-width:70ch;font-size:15px;margin:12px 0 0}
+.experience-page .exp-list{max-width:none}
+.experience-page .exp-entry summary{padding:22px 0;align-items:center}
+.experience-page .exp-entry summary strong{color:#f3f3f3;font-size:clamp(20px,2.1vw,30px);font-weight:720;line-height:1.25}
+.experience-page .exp-entry summary div span{display:block;font-size:14px;color:#bcbcbc;margin-top:5px}
+.experience-page .exp-entry time{font-size:13px;color:#bcbcbc}
+.experience-page .exp-entry i{color:#f3f3f3}
+.experience-page .exp-entry summary:hover strong{color:#fff;text-decoration:underline;text-underline-offset:.18em}
+.experience-page .exp-entry summary:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.experience-page .exp-entry>p,.experience-page .exp-entry>.exp-description{max-width:900px}
+.experience-page .printing-stats strong span{color:#f3f3f3;font-weight:700;font-size:.48em}
+.experience-page .printing-stats{gap:clamp(30px,7vw,100px);padding-bottom:32px}
+.experience-page .abi-presentation{display:grid;grid-template-columns:minmax(120px,.25fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);max-width:1000px;background:#191919;border:1px solid #414141;border-left:3px solid #f3f3f3;padding:clamp(20px,3vw,36px);margin:0 0 30px}
+.experience-page .abi-presentation-stat{display:flex;flex-direction:column;gap:8px}
+.experience-page .abi-presentation-stat strong{color:#f3f3f3;font-size:clamp(54px,7vw,90px);font-weight:750;letter-spacing:-.07em;line-height:1}
+.experience-page .abi-presentation-stat small{color:#bcbcbc;font-size:12px;line-height:1.4}
+.experience-page .abi-presentation h3{font-size:clamp(20px,2.5vw,31px);line-height:1.2;letter-spacing:-.035em;font-weight:730;color:#f3f3f3;margin:0 0 12px}
+.experience-page .abi-presentation p{font-size:15px;color:#c6c6c6;line-height:1.7;margin:0 0 12px}
+.experience-page .abi-presentation .abi-audience{font-size:13px;margin:0}
+.experience-page .abi-audience a{color:#f3f3f3;text-decoration:underline;text-underline-offset:.2em}
+.experience-page .abi-audience a:hover{color:var(--orange)}
+@media(max-width:750px){
+ .experience-page .abi-presentation{grid-template-columns:1fr;gap:18px}
+ .experience-page .exp-entry summary{gap:12px}
+ .experience-page .exp-entry>p{margin-right:0}
+}
