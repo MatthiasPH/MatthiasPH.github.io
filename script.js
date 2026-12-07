@@ -206,7 +206,7 @@
         [
           "Week 8",
           "CAD and shaft manufacture",
-          "Developed the CAD and began manufacturing the shafts. Two shaft manufacturing attempts failed.",
+          "Developed the SolidWorks transmission layout and designed the 6061 aluminium intermediate shaft, carrying two gears and supported by two bearings. Began shaft manufacture; two attempts failed.",
           "iteration"
         ],
         [
@@ -224,7 +224,7 @@
         [
           "Week 11",
           "Redesign and finalisation",
-          "Revised and finalised the design for demonstration.",
+          "After the initial bearing choice proved unsuitable, I revised the shaft arrangement and reworked the input and output shafts before finalising the design for demonstration.",
           "iteration"
         ],
         [
@@ -250,31 +250,31 @@
         [
           "Early November 2026",
           "CAD development",
-          "Developed the delta wing, forward canards and modular fuselage in CAD.",
+          "Developed the segmented delta wing, forward canards, vertical fin and modular fuselage in CAD as an independent aerospace design project.",
           "complete"
         ],
         [
           "December 2026",
           "Single-job manufacturing",
-          "Printed the first set of airframe components together in one FDM print job.",
+          "Printed the airframe structural components together in a single FDM print job, then began assembling the modular fuselage, delta wings and forward control surfaces.",
           "complete"
         ],
         [
           "December 2026",
           "Nose failure and redesign",
-          "The thin printed nose snapped during motor installation. Increased its thickness in CAD and reprinted the affected part.",
+          "The thin printed nose snapped during motor installation. I increased the nose thickness in CAD and reprinted the affected part to improve robustness during assembly.",
           "iteration"
         ],
         [
           "Current",
           "First physical assembly",
-          "Completed assembly of the first physical version of the aircraft. Flight performance has not yet been demonstrated.",
+          "Completed the first physical airframe assembly, incorporating propulsion and radio-control electronics. Flight performance has not yet been demonstrated.",
           "complete"
         ],
         [
           "Next",
           "Electrical and landing preparation",
-          "Resolder the battery connector and resolve the landing arrangement for the aircraft, which currently has no wheels.",
+          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels.",
           "planned"
         ]
       ]
@@ -288,7 +288,7 @@
         [
           "Week 1",
           "Individual concept design",
-          "Developed an independent initial design.",
+          "Developed my own CAD concept with a mobile chassis, hopper and multi-link gripper, exploring packaging, assembly interfaces and mechanism layout.",
           "complete"
         ],
         [
@@ -306,7 +306,7 @@
         [
           "Week 4",
           "Mechanism development",
-          "Developed the mechanical concepts further, introduced gears and identified new component constraints.",
+          "Developed the mechanisms further, introduced gears and identified component constraints. Trialled printed materials for stronger, lighter parts.",
           "iteration"
         ],
         [
@@ -324,7 +324,7 @@
         [
           "Week 7",
           "Rapid redesign",
-          "Accelerated electronics development and revised the CAD.",
+          "Accelerated electronics development and revised the CAD. Manufacturing was disrupted by a nozzle failure and unspooled filament; we recovered from both setbacks and continued fabricating components.",
           "iteration"
         ],
         [
@@ -336,7 +336,7 @@
         [
           "Week 9",
           "Veroboard and software",
-          "I developed the Veroboard layout and began software development with one teammate.",
+          "I developed the Veroboard layout and worked with one teammate on Arduino motor-control software in C, coordinating multiple actuators within the available electrical limits.",
           "complete"
         ],
         [
@@ -368,13 +368,13 @@
         [
           "August 2026",
           "First prototype failure",
-          "The initial RC car design performed poorly, requiring a complete restart of the CAD.",
+          "The first black 3D-printed chassis used a custom gearbox and servo steering. It performed poorly, requiring a complete restart of the CAD.",
           "iteration"
         ],
         [
           "September 2026",
           "New CAD architecture",
-          "Developed the replacement vehicle design from scratch.",
+          "Developed the replacement vehicle in CAD, working through gear ratios, centre distances, shaft alignment, printed supports and mounts to manage gear-mesh losses.",
           "complete"
         ],
         [
@@ -386,19 +386,19 @@
         [
           "Late October 2026",
           "First assembly of the revised design",
-          "The assembled prototype did not function as intended: several components had excessive movement or insufficient clearance.",
+          "The assembled prototype had excessive movement and insufficient clearance. Revised components to address backlash, stiffness and alignment.",
           "iteration"
         ],
         [
           "December 2026",
           "V2.1 steering and vibration iteration",
-          "The V2.1 steering mechanism underperformed. Redesigned the front steering kinematics and resolved the motor vibration issues; the revised V2.2 is now in production.",
+          "Following drivetrain bench tests, assembled V2.1 with a printed geartrain, rear axle, motor mount, servo steering and battery and ESC mounts. The steering underperformed; I redesigned the front steering kinematics and resolved motor vibration issues. V2.2 is in production.",
           "progress"
         ],
         [
           "Next",
           "Validation",
-          "Complete V2.2 production and test the revised steering and drivetrain as an integrated vehicle.",
+          "Complete V2.2 production, mechanical assembly and wiring, then validate the revised steering and drivetrain as an integrated vehicle. Full vehicle performance has not yet been established.",
           "planned"
         ]
       ]
@@ -424,13 +424,13 @@
         [
           "Late July / early August 2026",
           "V2 and animal-inspired behaviour",
-          "Following feedback that the robot should better resemble a dog, developed V2 with a greater focus on dog-like behaviour, sensors and control.",
+          "Developed V2 around eight MG90S servos providing independent hip and knee movement, with an ESP32-C3 coordinating gait behaviour. Improved sensor placement and cable routing to support obstacle detection and future autonomous behaviour.",
           "iteration"
         ],
         [
           "Early August 2026",
           "COMPAC demonstration preparation",
-          "Spent approximately 30 hours across two days bringing the robot to a working state and developing the software for the requested demonstration.",
+          "Spent approximately 30 hours across two days preparing a working prototype and software for the requested demonstration. Calibrated servo centres and travel limits and developed coordinated gait sequences while addressing mechanical interference and power distribution.",
           "complete"
         ],
         [
@@ -450,7 +450,7 @@
         [
           "Day 1",
           "CAD design",
-          "Designed the arm, geared joints and gripper for manufacture on one build plate.",
+          "Designed the rotating base, geared joints and geared two-finger gripper around MG90S servos, fitting all printed parts on one build plate.",
           "complete"
         ],
         [
@@ -482,19 +482,19 @@
         [
           "Week 9",
           "Modular Veroboard concept",
-          "Developed a design to consolidate electronics on a single Veroboard while keeping components accessible, removable and adjustable for servicing.",
+          "Designed a single serviceable Veroboard integrating an Arduino Uno, two motor-driver modules, a regulated 5 V buck converter and removable connectors, replacing a larger loose-wiring arrangement.",
           "complete"
         ],
         [
           "Week 10",
           "Soldering and layout iteration",
-          "Soldered the interconnections and checked physical clearances. Several board attempts failed because of clearance and alignment issues.",
+          "Organised signal routing and power distribution, soldered interconnections and checked physical clearances. Several board attempts failed due to clearance and alignment issues.",
           "iteration"
         ],
         [
           "Week 11",
           "Functional board and testing",
-          "Completed the board and tested it successfully; the electronics were functioning at this stage.",
+          "Completed the compact board and tested it through continuity checks and fault isolation. It was functioning at this stage, with improved service access.",
           "complete"
         ],
         [
@@ -532,7 +532,7 @@
         [
           "Next",
           "Physical prototype",
-          "Manufacture and assemble the parts once printing is reliable.",
+          "Manufacture and assemble the parts once printing is reliable, then test plotting on paper.",
           "planned"
         ]
       ]
@@ -546,7 +546,7 @@
         [
           "Design",
           "Tethered cap and tooling",
-          "Developed a tethered bottle-cap concept for the milk bottle neck. Two-part printed tooling includes circular cavities and alignment features.",
+          "Developed a tethered milk-bottle cap with a flexible connection between the cap and retaining ring. Two-part printed tooling has circular cavities and locating features for moulding and demoulding.",
           "complete"
         ],
         [
@@ -558,7 +558,7 @@
         [
           "Moulding trials",
           "Injection and demoulding",
-          "Moulded the cap and retaining ring. The photographs show excess polymer flash around the parting line, a visible manufacturing defect.",
+          "Moulded the cap and retaining ring. Initial trials showed flash around the parting line, indicating excess polymer outside the intended cavity; the photographs alone do not establish the root cause.",
           "iteration"
         ],
         [
@@ -677,11 +677,11 @@
       ],
       [
         "warman-nozzle-setback.webp",
-        "Removed printer nozzle with material residue; a fabrication setback."
+        "Failed printer nozzle during manufacturing; recovered and continued fabrication."
       ],
       [
         "warman-filament-setback.webp",
-        "Unspooled filament during component manufacturing."
+        "Unspooled filament caused a manufacturing setback, which we recovered from."
       ],
       [
         "development-125055.mp4",
@@ -834,6 +834,10 @@
         "Standing quadruped with on-board electronics and exposed wiring."
       ],
       [
+        "gearbox-transmission-cad.webp",
+        "Quadruped with ultrasonic sensing and additional sensor modules."
+      ],
+      [
         "development-125339.mp4",
         "Quadruped wiring and electronics during development."
       ],
@@ -942,10 +946,6 @@
       [
         "dog-sensor-stack.webp",
         "Initial SolidWorks gearbox layout, showing the early transmission configuration."
-      ],
-      [
-        "gearbox-transmission-cad.webp",
-        "SolidWorks transmission assembly showing gears and shaft arrangement."
       ],
       [
         "gearbox-shaft-drawing.webp",
