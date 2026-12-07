@@ -477,6 +477,7 @@ body.minimal-homepage .site-header{flex-shrink:0}
 .case-next .case-nav-item:last-child{border-left:1px solid #555;padding-right:0;align-items:flex-end;text-align:right}
 .case-next .case-nav-item .case-nav-label{font-size:.72rem;letter-spacing:.13em;font-weight:650;color:var(--orange)}
 .case-next .case-nav-item .case-nav-title{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,3vw,2.5rem);line-height:1.15;letter-spacing:-.045em;font-weight:650;color:#f6f6f6;overflow-wrap:anywhere}
+.case-next .case-nav-item .case-nav-name{color:inherit}
 .case-next .case-nav-arrow{color:var(--orange);flex-shrink:0}
 .case-next .case-nav-item:hover .case-nav-title{color:var(--orange)}
 .case-next .case-nav-item:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
