@@ -1136,7 +1136,7 @@
   const currentResults = {
     'gearbox': ['../assets/gearbox-workbench.webp','Physical gearbox prototype on the workbench.'],
     'mirage': ['../photos/mirage-assembled-dec.webp','Mirage physical prototype during propulsion and electronics integration.'],
-    'rc-car': ['../photos/rc-car-v2-chassis-dec.webp','V2.1 physical prototype, before the latest steering revision.']
+    'rc-car': ['../photos/rc-car-v22-steering.webp','V2.2 physical prototype · redesigned front steering, 7 December 2026.']
   };
   const result = currentResults[slug];
   if (result) {
