@@ -346,3 +346,37 @@ body.minimal-homepage .site-header{flex-shrink:0}
 .portfolio-facts .project-facts div{padding:8px 0;border:0;min-width:0}
 .portfolio-facts .project-facts dd{font-size:clamp(1.2rem,2.5vw,1.9rem);overflow-wrap:anywhere}
 @media(max-width:480px){.portfolio-facts .project-facts{gap:4px 16px;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Major case-study chapters: distinct from individual timeline milestones. */
+#main > :is(.engineering-timeline,.cad-viewer,.project-gallery,.project-story,.case-section,.case-details){
+  border-top: 3px solid #595959;
+  margin-block: clamp(38px,6vw,86px) 0;
+  padding-block: clamp(30px,5vw,65px) clamp(40px,6vw,86px);
+  position:relative;
+}
+#main > :is(.engineering-timeline,.cad-viewer,.project-gallery,.project-story,.case-section,.case-details)::before{
+  content:"";position:absolute;top:-3px;left:0;width:76px;height:3px;background:var(--orange);
+}
+#main > .engineering-timeline > h2,
+#main > .cad-viewer > h2,
+#main > .project-gallery > h2,
+#main > .project-story > h2:first-child{
+  font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;letter-spacing:-.055em;font-weight:680;margin:0 0 22px;
+}
+#main > .engineering-timeline .timeline-group + .timeline-group{
+  border-top:1px solid #414141;padding-top:32px;margin-top:44px;
+}
+#main > .engineering-timeline .timeline-group{margin-top:36px}
+#main > .engineering-timeline ol{border-left:2px solid #555}
+#main > .case-next{border-top:3px solid #595959;margin-top:clamp(28px,5vw,65px)}
+.contact-page{max-width:900px;padding-block:clamp(50px,8vw,100px)}
+.contact-page h1{font-size:clamp(3rem,8vw,7rem);line-height:1.08;letter-spacing:-.075em;margin:14px 0 20px}
+.contact-page>p,.contact-method p{color:#bcbcbc;max-width:65ch}
+.contact-method{border-top:2px solid #595959;margin-top:38px;padding:30px 0 12px}
+.contact-method h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:12px}
+.contact-method label{display:block;color:#bcbcbc;font-size:.85rem;margin:16px 0 8px}
+.contact-email-row{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.contact-email-row input{font:inherit;min-width:0;flex:1 1 260px;max-width:100%;padding:13px;background:#171717;border:1px solid #666;color:#fff;border-radius:0}
+.contact-page button[hidden]{display:none}
+.contact-page :is(a,button,input):focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+#copy-status{min-height:1.5em;margin:8px 0 12px}
