@@ -468,3 +468,20 @@ body.minimal-homepage .site-header{flex-shrink:0}
 .nav-desktop a.active:after{display:none}
 .nav-desktop{gap:clamp(18px,2.5vw,38px)}
 .nav-mobile a{text-decoration:underline;text-decoration-color:#555;text-underline-offset:.3em}
+
+/* Bidirectional case-study navigation. */
+.case-next{padding:clamp(28px,5vw,68px) 0}
+.case-next .case-nav-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.case-next .case-nav-item{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;margin:0;padding:16px clamp(16px,3vw,48px);min-width:0;font-size:inherit;letter-spacing:normal;line-height:1.4;font-weight:normal}
+.case-next .case-nav-item:first-child{padding-left:0}
+.case-next .case-nav-item:last-child{border-left:1px solid #555;padding-right:0;align-items:flex-end;text-align:right}
+.case-next .case-nav-item .case-nav-label{font-size:.72rem;letter-spacing:.13em;font-weight:650;color:var(--orange)}
+.case-next .case-nav-item .case-nav-title{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,3vw,2.5rem);line-height:1.15;letter-spacing:-.045em;font-weight:650;color:#f6f6f6;overflow-wrap:anywhere}
+.case-next .case-nav-arrow{color:var(--orange);flex-shrink:0}
+.case-next .case-nav-item:hover .case-nav-title{color:var(--orange)}
+.case-next .case-nav-item:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+@media(max-width:600px){
+ .case-next .case-nav-item{padding-inline:12px;gap:9px}
+ .case-next .case-nav-item .case-nav-title{font-size:clamp(1rem,4.2vw,1.45rem);gap:8px}
+ .case-next .case-nav-item .case-nav-label{font-size:.62rem;letter-spacing:.06em}
+}
