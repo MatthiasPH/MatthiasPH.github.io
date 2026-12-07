@@ -274,7 +274,7 @@
         [
           "Next",
           "Electrical and landing preparation",
-          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels.",
+          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels. Following initial flight validation, work towards the 270 km/h design speed target. This is a goal, not a demonstrated flight speed.",
           "planned"
         ]
       ]
@@ -398,7 +398,7 @@
         [
           "Next",
           "Validation",
-          "Complete V2.2 production, mechanical assembly and wiring, then validate the revised steering and drivetrain as an integrated vehicle. Full vehicle performance has not yet been established.",
+          "Complete V2.2 production, mechanical assembly and wiring, then validate the revised steering and drivetrain as an integrated vehicle. Full vehicle performance has not yet been established. The longer-term goals are to reach 50 km/h and develop autonomous driving capability; neither has been demonstrated yet.",
           "planned"
         ]
       ]
