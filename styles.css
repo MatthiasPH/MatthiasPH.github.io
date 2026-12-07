@@ -380,3 +380,39 @@ body.minimal-homepage .site-header{flex-shrink:0}
 .contact-page button[hidden]{display:none}
 .contact-page :is(a,button,input):focus-visible{outline:2px solid var(--orange);outline-offset:4px}
 #copy-status{min-height:1.5em;margin:8px 0 12px}
+
+/* Shared footer: high-contrast brand-orange closing section. */
+.footer{
+  background:var(--orange);
+  color:#141414;
+  border-top:0;
+}
+.footer .overline,
+.footer .eyebrow,
+.footer .footer-main h2,
+.footer .mail-link,
+.footer .footer-social,
+.footer .footer-social a,
+.footer .foot-bottom{
+  color:#141414;
+}
+.footer .mail-link{
+  border-bottom-color:#141414;
+  overflow-wrap:anywhere;
+}
+.footer a:hover{
+  color:#141414;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.footer a:focus-visible{
+  outline:2px solid #141414;
+  outline-offset:5px;
+}
+.footer .foot-bottom{
+  border-top:1px solid #14141455;
+}
+.footer ::selection{
+  background:#141414;
+  color:#ff742e;
+}
