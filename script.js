@@ -133,7 +133,7 @@
 })();
 
 
-// Engineering timelines for every case study. Show the project outcome, then development history.
+// Engineering timelines for every case study. Insert before next-project navigation.
 (() => {
   const timelines = {
   "level-one-rocket": [
@@ -945,7 +945,7 @@
     "Week 8": [
       [
         "dog-sensor-stack.webp",
-        "Initial SolidWorks gearbox layout, showing the early transmission configuration."
+        "SolidWorks transmission assembly showing gears and shaft arrangement."
       ],
       [
         "gearbox-shaft-drawing.webp",
@@ -1117,8 +1117,7 @@
     }
     block.append(list);section.append(block);
   }
-  // Keep the current physical result above the timeline. Existing CAD and
-  // detailed case-study sections remain available immediately below it.
+  // Show the physical outcome first, then the chronological engineering record.
   const main = document.getElementById('main');
   const cad = main?.querySelector(':scope > .cad-viewer');
   const hero = main?.querySelector(':scope > .case-image');
@@ -1128,21 +1127,30 @@
     'rc-car': ['../photos/rc-car-v2-chassis-dec.webp','V2.1 physical prototype; V2.2 with revised steering is in production.']
   };
   const result = currentResults[slug];
-  if (result && cad) {
+  if (result) {
     const outcome = make('section','shell case-image');
     const fig = make('figure','case-hero-media');
     const img = make('img');
     img.src=result[0]; img.alt=result[1]; img.decoding='async';
-    fig.append(img,make('figcaption','',result[1]));
-    outcome.append(fig);
-    cad.before(outcome,section);
+    fig.append(img,make('figcaption','',result[1])); outcome.append(fig);
+    const after = main?.querySelector(':scope > .portfolio-facts') || main?.querySelector(':scope > .case-header');
+    if(after) after.after(outcome,section); else anchor.before(outcome,section);
+    // The RC car's old V1 hero is already documented in its timeline.
+    if(slug==='rc-car' && hero) hero.remove();
   } else if (hero) {
     hero.after(section);
   } else if (cad) {
     cad.after(section);
   } else {
     const facts = main?.querySelector(':scope > .portfolio-facts') || main?.querySelector(':scope > .case-header');
-    if(facts) facts.after(section);
-    else anchor.before(section);
+    if(facts) facts.after(section); else anchor.before(section);
+  }
+  // Preserve the actual technical narrative in the timeline instead of repeating it.
+  // Leave unrelated galleries, interactive CAD and rocket flight details intact.
+  if (main && section.isConnected) {
+    const consolidated = ['mirage','gearbox','warman','rc-car','injection-moulding','quadruped','robotic-arm','electronics','pencil-plotter'];
+    if (consolidated.includes(slug)) {
+      main.querySelectorAll(':scope > .project-story, :scope > .case-details').forEach(el=>el.remove());
+    }
   }
 })();
