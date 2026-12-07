@@ -1154,3 +1154,38 @@
     }
   }
 })();
+
+/* Contact is a normal web page; email apps are optional. */
+(() => {
+  const script = document.querySelector('script[src$="script.js"]');
+  if (!script) return;
+  const contactURL = new URL('contact.html', script.src).href;
+  for (const link of document.querySelectorAll('a[href^="mailto:"]:not([data-email-direct])')) {
+    link.href = contactURL;
+  }
+  const mobile = document.getElementById('mobile-menu');
+  if (mobile && !Array.from(mobile.querySelectorAll('a')).some(a => a.href === contactURL)) {
+    const link = document.createElement('a');
+    link.href = contactURL;
+    link.textContent = 'Contact';
+    mobile.append(link);
+  }
+  const field = document.getElementById('contact-email');
+  const button = document.getElementById('copy-email');
+  const status = document.getElementById('copy-status');
+  if (!field || !button || !status) return;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(field.value);
+        status.textContent = 'Email address copied.';
+        return;
+      }
+      throw new Error('Clipboard unavailable');
+    } catch {
+      field.focus(); field.select(); field.setSelectionRange(0, field.value.length);
+      status.textContent = 'Email selected. Copy it using your device’s copy command.';
+    }
+  });
+})();
