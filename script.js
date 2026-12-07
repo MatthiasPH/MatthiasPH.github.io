@@ -1169,7 +1169,7 @@
 
 /* Contact is a normal web page; email apps are optional. */
 (() => {
-  const script = document.querySelector('script[src$="script.js"]');
+  const script = document.querySelector('script[src$="script.js"], script[src*="script.js?"]');
   if (!script) return;
   const contactURL = new URL('contact.html', script.src).href;
   for (const link of document.querySelectorAll('a[href^="mailto:"]:not([data-email-direct])')) {
