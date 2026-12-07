@@ -97,3 +97,1025 @@
     });
   }
 })();
+
+// Keep the case study sequence in sync with the curated project archive.
+(() => {
+  const sequence = [
+    ['level-one-rocket', 'Level 1 Rocket Launch'],
+    ['gearbox', 'Gearbox Design'],
+    ['mirage', 'Mirage Delta Canard'],
+    ['warman', 'Warman Design Project'],
+    ['rc-car', 'Custom RC Car'],
+    ['injection-moulding', 'Injection Moulding & Polymer Manufacturing'],
+    ['quadruped', 'Quadruped Robot — V2'],
+    ['robotic-arm', 'Robotic Arm'],
+    ['electronics', 'Modular Electronics Control Board'],
+    ['pencil-plotter', 'Pencil Plotter']
+  ];
+  const back = document.querySelector('.case-back > span');
+  if (!back) return;
+  const slug = location.pathname.split('/').pop().replace(/\.html$/, '');
+  const index = sequence.findIndex(([id]) => id === slug);
+  if (index < 0) return;
+  const number = i => String(i + 1).padStart(2, '0');
+  const next = (index + 1) % sequence.length;
+  back.textContent = `${number(index)} / ${String(sequence.length).padStart(2, '0')}`;
+  const label = document.querySelector('.case-next .overline');
+  const link = document.querySelector('.case-next a');
+  if (label) label.textContent = `NEXT PROJECT · ${number(next)}`;
+  if (link) {
+    link.setAttribute('href', `${sequence[next][0]}.html`);
+    const arrow = document.createElement('span');
+    arrow.setAttribute('aria-hidden', 'true');
+    arrow.textContent = '↗';
+    link.replaceChildren(document.createTextNode(`${sequence[next][1]} `), arrow);
+  }
+})();
+
+
+// Engineering timelines for every case study. Insert before next-project navigation.
+(() => {
+  const timelines = {
+  "level-one-rocket": [
+    {
+      "title": "Level 1 rocket · design to flight",
+      "intro": "The original rocket progressed from simulation to manufacture and a completed launch.",
+      "events": [
+        [
+          "August 2026",
+          "Concept and simulation",
+          "Developed the initial rocket design in OpenRocket.",
+          "complete"
+        ],
+        [
+          "September 2026",
+          "Manufacturing",
+          "Manufactured the components for the first rocket.",
+          "complete"
+        ],
+        [
+          "October 2026",
+          "Final fabrication and finishing",
+          "Completed the assembly and painted the rocket in preparation for launch.",
+          "complete"
+        ],
+        [
+          "1 November 2026",
+          "Launch and validation",
+          "Launched the Level 1 rocket; the recorded project results were approximately 550 m altitude and Mach 0.4.",
+          "complete"
+        ]
+      ]
+    },
+    {
+      "title": "Personal rocket · second build",
+      "intro": "A separate personal development effort following the Level 1 launch. The new design has not yet flown.",
+      "events": [
+        [
+          "Current",
+          "Mechanical design",
+          "Motor housing design remains outstanding. The proposed material approach is PETG with epoxy; this has not yet been validated.",
+          "progress"
+        ],
+        [
+          "Current",
+          "Electronics packaging",
+          "Design an enclosure for the available ESP32-C3, MPU6050 IMU, microSD hardware and small 2S LiPo batteries.",
+          "planned"
+        ],
+        [
+          "Next",
+          "Integration and validation",
+          "Complete mechanical and electronics integration, then review and test the assembly before any flight.",
+          "planned"
+        ]
+      ]
+    }
+  ],
+  "gearbox": [
+    {
+      "title": "Design and manufacturing timeline",
+      "intro": "Semester 2 · weeks 7–12",
+      "events": [
+        [
+          "Week 7",
+          "Initial design",
+          "Began developing the gearbox concept and overall design.",
+          "complete"
+        ],
+        [
+          "Week 8",
+          "CAD and shaft manufacture",
+          "Developed the CAD and began manufacturing the shafts. Two shaft manufacturing attempts failed.",
+          "iteration"
+        ],
+        [
+          "Week 9",
+          "Housing design",
+          "Developed the gearbox housing around the transmission layout. Tested the early assembly for fit, component interference and clearance before further optimisation.",
+          "complete"
+        ],
+        [
+          "Week 10",
+          "Optimisation",
+          "Refined the gearbox design against the project constraints.",
+          "complete"
+        ],
+        [
+          "Week 11",
+          "Redesign and finalisation",
+          "Revised and finalised the design for demonstration.",
+          "iteration"
+        ],
+        [
+          "Week 12",
+          "Final demonstration",
+          "Presented the gearbox; the project ranked best overall when weight, volume and cost were considered together.",
+          "complete"
+        ]
+      ]
+    }
+  ],
+  "mirage": [
+    {
+      "title": "From concept to physical aircraft",
+      "intro": "October–December 2026",
+      "events": [
+        [
+          "29 October 2026",
+          "Initial concept",
+          "Sketched the initial Mirage-inspired aircraft design and developed the first layout.",
+          "complete"
+        ],
+        [
+          "Early November 2026",
+          "CAD development",
+          "Developed the delta wing, forward canards and modular fuselage in CAD.",
+          "complete"
+        ],
+        [
+          "December 2026",
+          "Single-job manufacturing",
+          "Printed the first set of airframe components together in one FDM print job.",
+          "complete"
+        ],
+        [
+          "December 2026",
+          "Nose failure and redesign",
+          "The thin printed nose snapped during motor installation. Increased its thickness in CAD and reprinted the affected part.",
+          "iteration"
+        ],
+        [
+          "Current",
+          "First physical assembly",
+          "Completed assembly of the first physical version of the aircraft. Flight performance has not yet been demonstrated.",
+          "complete"
+        ],
+        [
+          "Next",
+          "Electrical and landing preparation",
+          "Resolder the battery connector and resolve the landing arrangement for the aircraft, which currently has no wheels.",
+          "planned"
+        ]
+      ]
+    }
+  ],
+  "warman": [
+    {
+      "title": "12-week design and integration process",
+      "intro": "Team project · individual design, mechanical fabrication, electronics and software",
+      "events": [
+        [
+          "Week 1",
+          "Individual concept design",
+          "Developed an independent initial design.",
+          "complete"
+        ],
+        [
+          "Week 2",
+          "Team concept selection",
+          "Selected a teammate’s concept as the basis for the team machine.",
+          "complete"
+        ],
+        [
+          "Week 3",
+          "Fabrication and basic electronics",
+          "Began laser-cutting parts and developing the initial electronics.",
+          "complete"
+        ],
+        [
+          "Week 4",
+          "Mechanism development",
+          "Developed the mechanical concepts further, introduced gears and identified new component constraints.",
+          "iteration"
+        ],
+        [
+          "Week 5",
+          "First working arm",
+          "Completed one functional arm. Identified the need for a second arm and a platform to deliver balls to the centre.",
+          "complete"
+        ],
+        [
+          "Week 6",
+          "Mini demonstration",
+          "Discovered that table dimensions varied between randomly assigned stations, so the arms needed to be adjustable.",
+          "iteration"
+        ],
+        [
+          "Week 7",
+          "Rapid redesign",
+          "Accelerated electronics development and revised the CAD.",
+          "iteration"
+        ],
+        [
+          "Week 8",
+          "Electronics setbacks",
+          "Three Arduinos failed during development following simple mistakes.",
+          "iteration"
+        ],
+        [
+          "Week 9",
+          "Veroboard and software",
+          "I developed the Veroboard layout and began software development with one teammate.",
+          "complete"
+        ],
+        [
+          "Week 10",
+          "System integration",
+          "Continued Veroboard and software development while the team finalised the housing, arms and extendable arm mechanisms.",
+          "complete"
+        ],
+        [
+          "Week 11",
+          "Testing",
+          "Tested the integrated machine ahead of the final demonstration.",
+          "complete"
+        ],
+        [
+          "Week 12",
+          "Failure recovery and demonstration",
+          "Electronics failed shortly before the demonstration. Reverted to the Week 6 electronics design, restored functionality and successfully completed the demonstration.",
+          "iteration"
+        ]
+      ]
+    }
+  ],
+  "rc-car": [
+    {
+      "title": "Prototype development and redesign",
+      "intro": "August–December 2026",
+      "events": [
+        [
+          "August 2026",
+          "First prototype failure",
+          "The initial RC car design performed poorly, requiring a complete restart of the CAD.",
+          "iteration"
+        ],
+        [
+          "September 2026",
+          "New CAD architecture",
+          "Developed the replacement vehicle design from scratch.",
+          "complete"
+        ],
+        [
+          "October 2026",
+          "Design finalisation and print trials",
+          "Finalised the new CAD and began printing components for testing.",
+          "complete"
+        ],
+        [
+          "Late October 2026",
+          "First assembly of the revised design",
+          "The assembled prototype did not function as intended: several components had excessive movement or insufficient clearance.",
+          "iteration"
+        ],
+        [
+          "December 2026",
+          "V2.1 steering and vibration iteration",
+          "The V2.1 steering mechanism underperformed. Redesigned the front steering kinematics and resolved the motor vibration issues; the revised V2.2 is now in production.",
+          "progress"
+        ],
+        [
+          "Next",
+          "Validation",
+          "Complete V2.2 production and test the revised steering and drivetrain as an integrated vehicle.",
+          "planned"
+        ]
+      ]
+    }
+  ],
+  "quadruped": [
+    {
+      "title": "Development of the quadruped",
+      "intro": "February–August 2026",
+      "events": [
+        [
+          "February 2026",
+          "Project started",
+          "Began developing the quadruped robot concept.",
+          "complete"
+        ],
+        [
+          "Late July 2026",
+          "First physical version",
+          "Manufactured and assembled the main components of the initial version.",
+          "complete"
+        ],
+        [
+          "Late July / early August 2026",
+          "V2 and animal-inspired behaviour",
+          "Following feedback that the robot should better resemble a dog, developed V2 with a greater focus on dog-like behaviour, sensors and control.",
+          "iteration"
+        ],
+        [
+          "Early August 2026",
+          "COMPAC demonstration preparation",
+          "Spent approximately 30 hours across two days bringing the robot to a working state and developing the software for the requested demonstration.",
+          "complete"
+        ],
+        [
+          "Current",
+          "Development paused",
+          "No substantial development since the interview; further work is constrained by the cost of additional hardware.",
+          "paused"
+        ]
+      ]
+    }
+  ],
+  "robotic-arm": [
+    {
+      "title": "One-day design and build",
+      "intro": "A rapid prototyping exercise rather than a multi-week project.",
+      "events": [
+        [
+          "Day 1",
+          "CAD design",
+          "Designed the arm, geared joints and gripper for manufacture on one build plate.",
+          "complete"
+        ],
+        [
+          "Day 1",
+          "Printing",
+          "Fabricated the arm components in a single build-plate run.",
+          "complete"
+        ],
+        [
+          "Day 1",
+          "Assembly",
+          "Assembled the printed parts and MG90S servos.",
+          "complete"
+        ],
+        [
+          "Day 1",
+          "Testing",
+          "Connected the controls and carried out bench demonstrations of the arm.",
+          "complete"
+        ]
+      ]
+    }
+  ],
+  "electronics": [
+    {
+      "title": "Modular control board development",
+      "intro": "Warman project · weeks 9–12 · my electronics contribution",
+      "events": [
+        [
+          "Week 9",
+          "Modular Veroboard concept",
+          "Developed a design to consolidate electronics on a single Veroboard while keeping components accessible, removable and adjustable for servicing.",
+          "complete"
+        ],
+        [
+          "Week 10",
+          "Soldering and layout iteration",
+          "Soldered the interconnections and checked physical clearances. Several board attempts failed because of clearance and alignment issues.",
+          "iteration"
+        ],
+        [
+          "Week 11",
+          "Functional board and testing",
+          "Completed the board and tested it successfully; the electronics were functioning at this stage.",
+          "complete"
+        ],
+        [
+          "Week 12 · Tuesday",
+          "System-wide electronics failure",
+          "Two days before the competition, the electronics failed. Reverted to the earlier Veroboard and replaced the Arduino, motors, motor drivers and other affected electronics.",
+          "iteration"
+        ],
+        [
+          "Week 12 · competition day",
+          "Successful recovery",
+          "Restored the machine to working condition and successfully completed the demonstration.",
+          "complete"
+        ]
+      ]
+    }
+  ],
+  "pencil-plotter": [
+    {
+      "title": "Design and development timeline",
+      "intro": "CAD complete; physical prototype pending.",
+      "events": [
+        [
+          "Late September 2026",
+          "CAD design",
+          "Developed the pencil plotter CAD assembly.",
+          "complete"
+        ],
+        [
+          "Current",
+          "Fabrication deferred",
+          "Physical parts have not yet been manufactured, partly due to ongoing 3D printer reliability problems.",
+          "paused"
+        ],
+        [
+          "Next",
+          "Physical prototype",
+          "Manufacture and assemble the parts once printing is reliable.",
+          "planned"
+        ]
+      ]
+    }
+  ],
+  "injection-moulding": [
+    {
+      "title": "Tooling, moulding and fit evaluation",
+      "intro": "University manufacturing exercise · sequence based on project photographs; dates not supplied.",
+      "events": [
+        [
+          "Design",
+          "Tethered cap and tooling",
+          "Developed a tethered bottle-cap concept for the milk bottle neck. Two-part printed tooling includes circular cavities and alignment features.",
+          "complete"
+        ],
+        [
+          "Analysis",
+          "Flow analysis",
+          "The fill-time simulation predicts a maximum fill time of approximately 6.67 seconds, with the retaining ring filling last. This is a simulation result, not a measured production cycle time.",
+          "complete"
+        ],
+        [
+          "Moulding trials",
+          "Injection and demoulding",
+          "Moulded the cap and retaining ring. The photographs show excess polymer flash around the parting line, a visible manufacturing defect.",
+          "iteration"
+        ],
+        [
+          "Finishing and fit",
+          "Prototype fit and liquid-flow test",
+          "Removed the cap from the mould and checked its fit on the milk bottle. Tested the fitted cap over a sink to assess whether liquid escaped. The test is qualitative; leakage rate and durability have not been quantified.",
+          "complete"
+        ]
+      ]
+    }
+  ]
+};
+  const slug = location.pathname.split('/').pop().replace(/\.html$/, '');
+  const timelinePhotos = {
+  "warman": {
+    "Week 3": [
+      [
+        "warman-gripper-first-layer.webp",
+        "First-layer toolpath for the geared gripper jaw."
+      ],
+      [
+        "warman-gripper-infill.webp",
+        "Gripper jaw during printing, with infill exposed."
+      ],
+      [
+        "warman-gripper-printed.webp",
+        "Printed gripper jaws, spacers and mounting component on the build plate."
+      ],
+      [
+        "warman-motor-driver-wiring.webp",
+        "Early soldered motor-driver connections."
+      ],
+      [
+        "development-124317.mp4",
+        "Printing geared components during fabrication."
+      ]
+    ],
+    "Week 4": [
+      [
+        "warman-gripper-prototype.webp",
+        "Early servo-driven gripper with printed and laser-cut components."
+      ],
+      [
+        "warman-arm-printing.webp",
+        "FDM manufacture of arm link components."
+      ],
+      [
+        "warman-gear-mechanism.webp",
+        "Motor, spur gears, supports and paired arm links during assembly."
+      ],
+      [
+        "warman-print-failure.webp",
+        "An unsuccessful print during component fabrication."
+      ],
+      [
+        "development-124213.mp4",
+        "Early gripper actuation bench test."
+      ],
+      [
+        "development-124252.mp4",
+        "Gripper and servo mechanism under bench testing."
+      ],
+      [
+        "development-124517.mp4",
+        "Close-up of the geared arm and gripper mechanism."
+      ]
+    ],
+    "Week 5": [
+      [
+        "warman-arm-assembly.webp",
+        "Arm and gripper assembly during mechanical and electrical integration."
+      ],
+      [
+        "warman-ball-grip-test.webp",
+        "Gripper holding a tennis ball during a functional test."
+      ],
+      [
+        "development-124349.mp4",
+        "Arm and ball-handling mechanism on the test table."
+      ],
+      [
+        "development-124409.mp4",
+        "Early ball handling and mechanism adjustments."
+      ],
+      [
+        "development-124732.mp4",
+        "Arm mechanism travel test."
+      ],
+      [
+        "development-124820.mp4",
+        "Gripper and ball transfer test."
+      ]
+    ],
+    "Week 6": [
+      [
+        "warman-dual-arm-test.webp",
+        "Two-arm system with ball fixtures and central delivery structure on a test table."
+      ],
+      [
+        "development-124901.mp4",
+        "Close-up of an arm mechanism during adjustment."
+      ],
+      [
+        "development-124944.mp4",
+        "Prototype ball-handling test on the project table."
+      ],
+      [
+        "development-125013.mp4",
+        "Further prototype testing at the project table."
+      ]
+    ],
+    "Week 7": [
+      [
+        "warman-print-defect.webp",
+        "Local print defect highlighted during fabrication."
+      ],
+      [
+        "warman-nozzle-setback.webp",
+        "Removed printer nozzle with material residue; a fabrication setback."
+      ],
+      [
+        "warman-filament-setback.webp",
+        "Unspooled filament during component manufacturing."
+      ],
+      [
+        "development-125055.mp4",
+        "Arm and ball-handling mechanism during workshop development."
+      ]
+    ],
+    "Week 9": [
+      [
+        "warman-board-layout.webp",
+        "Larger modular board with socket headers positioned for assembly."
+      ]
+    ],
+    "Week 10": [
+      [
+        "warman-board-interconnects.webp",
+        "Progressive wiring of the modular board and its removable connectors."
+      ],
+      [
+        "warman-board-wiring-final.webp",
+        "Modular board with power and signal wiring installed."
+      ],
+      [
+        "warman-arduino-integration.webp",
+        "Arduino and modular board positioned inside the laser-cut chassis."
+      ],
+      [
+        "warman-motor-integration.webp",
+        "Wiring integration beside the geared arm drive."
+      ],
+      [
+        "warman-dual-arm-integrated.webp",
+        "Integrated dual-arm prototype with central delivery structure."
+      ]
+    ],
+    "Week 11": [
+      [
+        "warman-board-enclosure.webp",
+        "Arduino, motor drivers and power module in the printed electronics enclosure."
+      ],
+      [
+        "development-125107.mp4",
+        "Integrated dual-arm machine undergoing table testing."
+      ],
+      [
+        "development-125147.mp4",
+        "Integrated machine and ball-handling test."
+      ]
+    ],
+    "Week 12": [
+      [
+        "warman-final-prototype.webp",
+        "Completed Warman prototype at the end of the project."
+      ],
+      [
+        "warman-team.webp",
+        "The team with the completed Warman machine."
+      ]
+    ]
+  },
+  "electronics": {
+    "Week 9": [
+      [
+        "warman-board-headers-top.webp",
+        "Initial small Veroboard with pin headers."
+      ],
+      [
+        "warman-board-headers-bottom.webp",
+        "Soldered underside of the small Veroboard."
+      ],
+      [
+        "warman-board-layout.webp",
+        "Larger modular board with socket headers positioned for assembly."
+      ]
+    ],
+    "Week 10": [
+      [
+        "warman-board-power-module.webp",
+        "Power module and initial wiring installed on the modular board."
+      ],
+      [
+        "warman-board-interconnects.webp",
+        "Progressive wiring of the modular board and its removable connectors."
+      ],
+      [
+        "warman-board-wiring-final.webp",
+        "Modular board with power and signal wiring installed."
+      ],
+      [
+        "warman-arduino-integration.webp",
+        "Arduino and modular board positioned inside the laser-cut chassis."
+      ],
+      [
+        "warman-motor-integration.webp",
+        "Wiring integration beside the geared arm drive."
+      ]
+    ],
+    "Week 11": [
+      [
+        "warman-board-enclosure.webp",
+        "Arduino, motor drivers and power module in the printed electronics enclosure."
+      ]
+    ],
+    "Week 12 · competition day": [
+      [
+        "warman-final-prototype.webp",
+        "Completed Warman prototype at the end of the project."
+      ]
+    ]
+  },
+  "quadruped": {
+    "Late July 2026": [
+      [
+        "dog-chassis.webp",
+        "Printed quadruped chassis and enclosure components."
+      ],
+      [
+        "dog-leg-assembly.webp",
+        "Partially assembled servo-actuated legs and front sensor mounting area."
+      ]
+    ],
+    "Late July / early August 2026": [
+      [
+        "dog-ultrasonic.webp",
+        "Ultrasonic sensor and servo installation on the quadruped chassis."
+      ],
+      [
+        "dog-wired-prototype.webp",
+        "Quadruped with ultrasonic sensor and external wiring."
+      ],
+      [
+        "dog-servo-wiring.webp",
+        "Underside showing servo wiring and breadboard connections."
+      ],
+      [
+        "development-125316.mp4",
+        "Quadruped bench setup and manual support during testing."
+      ],
+      [
+        "development-125331.mp4",
+        "Quadruped sensor and electronics bench test."
+      ]
+    ],
+    "Early August 2026": [
+      [
+        "dog-control-bench.webp",
+        "Bench setup during electronics and software development."
+      ],
+      [
+        "dog-standing.webp",
+        "Standing quadruped with on-board electronics and exposed wiring."
+      ],
+      [
+        "dog-sensor-stack.webp",
+        "Quadruped with ultrasonic sensing and additional sensor modules."
+      ],
+      [
+        "development-125339.mp4",
+        "Quadruped wiring and electronics during development."
+      ],
+      [
+        "development-125530.mp4",
+        "Quadruped control and movement test at the workbench."
+      ],
+      [
+        "development-125631.mp4",
+        "Quadruped floor test with external connections."
+      ]
+    ]
+  },
+  "injection-moulding": {
+    "Design": [
+      [
+        "mould-tooling.webp",
+        "Two-part printed mould tooling with alignment features and circular cavities."
+      ]
+    ],
+    "Moulding trials": [
+      [
+        "mould-flash.webp",
+        "Moulded cap and tether with visible excess material around the parting line."
+      ],
+      [
+        "mould-demoulding.webp",
+        "Opening the mould and removing the part, with visible flash."
+      ]
+    ],
+    "Finishing and fit": [
+      [
+        "mould-cap.webp",
+        "Demoulded tethered bottle-cap prototype."
+      ],
+      [
+        "mould-fit-check.webp",
+        "Fit check of the cap and retaining ring on a milk bottle."
+      ],
+      [
+        "mould-fitted-cap.webp",
+        "Tethered cap fitted to the bottle neck."
+      ],
+      [
+        "development-125212.mp4",
+        "Qualitative liquid-flow and leakage test of the fitted milk-bottle cap over a sink."
+      ]
+    ],
+    "Analysis": [
+      [
+        "mould-flow-analysis.webp",
+        "Simulated fill-time distribution: predicted maximum approximately 6.67 s; the tether ring fills last."
+      ]
+    ]
+  },
+  "rc-car": {
+    "August 2026": [
+      [
+        "car-v1-parts.webp",
+        "Black chassis and disassembled printed drivetrain parts."
+      ],
+      [
+        "car-v1-steering-detail.webp",
+        "Early steering and chassis geometry detail."
+      ],
+      [
+        "car-v1-chassis.webp",
+        "Early segmented chassis and linkage assembly."
+      ],
+      [
+        "car-v1-differential.webp",
+        "Printed bevel-gear differential assembly."
+      ],
+      [
+        "car-v1-drivetrain.webp",
+        "Early drivetrain and motor installed in the chassis."
+      ]
+    ],
+    "September 2026": [
+      [
+        "car-v2-cad.webp",
+        "CAD assembly showing wheel, drivetrain and steering packaging."
+      ]
+    ],
+    "December 2026": [
+      [
+        "car-v21-parts.webp",
+        "Printed components for the V2.1 chassis and steering assembly."
+      ],
+      [
+        "rc-car-v2-chassis-dec.webp",
+        "V2.1 chassis with printed drivetrain, battery and ESC."
+      ],
+      [
+        "rc-car-v2-steering-dec.webp",
+        "V2.1 front steering mechanism before redesign."
+      ],
+      [
+        "car-v21-steering-review.webp",
+        "V2.1 steering and chassis during prototype review."
+      ]
+    ]
+  },
+  "gearbox": {
+    "Week 8": [
+      [
+        "gearbox-transmission-cad.webp",
+        "SolidWorks transmission assembly showing gears and shaft arrangement."
+      ],
+      [
+        "gearbox-shaft-drawing.webp",
+        "Dimensioned 6061 aluminium middle-shaft engineering drawing."
+      ]
+    ],
+    "Week 9": [
+      [
+        "gearbox-housing-prototype.webp",
+        "Printed gearbox housing with bearing and shaft openings."
+      ],
+      [
+        "development-125718.mp4",
+        "Early housing development: trial assembly to check fit, clearances and component interference."
+      ]
+    ]
+  },
+  "robotic-arm": {
+    "Printing": [
+      [
+        "arm-printed-components.webp",
+        "Printed base, gears, links and gripper components."
+      ]
+    ],
+    "Assembly": [
+      [
+        "arm-base-assembly.webp",
+        "Initial base assembly and mounting structure."
+      ],
+      [
+        "arm-servo-installation.webp",
+        "Servo installation in the base and upright."
+      ],
+      [
+        "arm-assembled.webp",
+        "Assembled geared robotic arm and gripper."
+      ]
+    ],
+    "Testing": [
+      [
+        "arm-control-wiring.webp",
+        "Arm connected to a breadboard and control wiring."
+      ],
+      [
+        "arm-final.webp",
+        "Completed arm showing servos, gearing and gripper."
+      ],
+      [
+        "development-125728.mp4",
+        "Robotic arm and gripper bench demonstration."
+      ],
+      [
+        "development-125749.mp4",
+        "Robotic arm connected to the control setup during a demonstration."
+      ]
+    ]
+  },
+  "mirage": {
+    "Single-job manufacturing": [
+      [
+        "mirage-parts-dec.webp",
+        "Printed wing and fuselage components before assembly."
+      ],
+      [
+        "mirage-print-dec.mp4",
+        "Time-lapse of the airframe components printed in one job."
+      ]
+    ],
+    "Nose failure and redesign": [
+      [
+        "mirage-motor-dec.webp",
+        "Motor mounting area during assembly and redesign."
+      ]
+    ],
+    "First physical assembly": [
+      [
+        "mirage-wing-dec.webp",
+        "Delta wing and central fuselage during assembly."
+      ],
+      [
+        "mirage-assembled-dec.webp",
+        "Aircraft during propulsion and control electronics integration."
+      ]
+    ]
+  },
+  "level-one-rocket": {
+    "1 November 2026": [
+      [
+        "rocket-on-rail.webp",
+        "Original rocket on the launch rail before flight."
+      ]
+    ]
+  },
+  "pencil-plotter": {
+    "CAD design": [
+      [
+        "pencil-plotter-pen-up.webp",
+        "Existing CAD render of the pencil plotter in its pen-up configuration. Physical fabrication is still pending."
+      ]
+    ]
+  }
+};
+  const groups = timelines[slug];
+  const anchor = document.querySelector('.case-next');
+  if (!groups || !anchor || document.getElementById('engineering-timeline')) return;
+  const css = document.createElement('style');
+  css.textContent = `
+    .engineering-timeline {padding-block: clamp(2.5rem,6vw,5rem);border-top:1px solid #292929}
+    .engineering-timeline .timeline-kicker {display:block;color:#ff742e;letter-spacing:.12em;font-size:.72rem;font-weight:650;margin-bottom:.65rem}
+    .engineering-timeline h2 {font-size:clamp(1.8rem,4vw,2.75rem);letter-spacing:-.045em;line-height:1.15;margin:0 0 .8rem}
+    .engineering-timeline .timeline-group {margin-top:2rem}
+    .engineering-timeline h3 {font-size:clamp(1.15rem,2.5vw,1.5rem);line-height:1.25;margin:0 0 .4rem}
+    .engineering-timeline .timeline-intro {color:#b0b0b0;font-size:.9rem;margin:0 0 1.4rem;line-height:1.55}
+    .engineering-timeline ol {list-style:none;padding:0;margin:0 0 0 .4rem;border-left:1px solid #494949}
+    .engineering-timeline li {position:relative;display:grid;grid-template-columns:minmax(7rem,10rem) minmax(0,1fr);align-items:start;gap:1.4rem;padding:0 0 2.2rem 1.6rem}
+    .engineering-timeline li:last-child {padding-bottom:.2rem}
+    .engineering-timeline li::before {content:'';width:.65rem;height:.65rem;border:2px solid #ff742e;border-radius:50%;background:#ff742e;position:absolute;left:-.42rem;top:.3rem;box-sizing:border-box;box-shadow:0 0 0 4px #080808}
+    .engineering-timeline li[data-state=planned]::before,.engineering-timeline li[data-state=paused]::before {background:#080808;border-color:#929292}
+    .engineering-timeline li[data-state=progress]::before {background:#080808}
+    .engineering-timeline .timeline-date {font-size:.82rem;font-weight:650;color:#e0e0e0;line-height:1.6}
+    .engineering-timeline .timeline-state {display:block;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#aaa;margin-top:.25rem}
+    .engineering-timeline li[data-state=iteration] .timeline-state,.engineering-timeline li[data-state=progress] .timeline-state {color:#ff9c6e}
+    .engineering-timeline h4 {font-size:1.05rem;line-height:1.35;margin:0 0 .3rem;font-weight:650}
+    .engineering-timeline li p {color:#bcbcbc;font-size:.92rem;line-height:1.65;margin:0}
+    .engineering-timeline .timeline-photos {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));gap:1rem;margin-top:1rem;align-items:start}
+    .engineering-timeline .timeline-photos figure {margin:0;min-width:0}
+    .engineering-timeline .timeline-photos a {display:block;overflow:hidden;border:1px solid #333;border-radius:4px}
+    .engineering-timeline .timeline-photos a:focus-visible {outline:2px solid #ff742e;outline-offset:3px}
+    .engineering-timeline .timeline-photos img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#141414}
+    .engineering-timeline .timeline-photos figcaption {font-size:.76rem;line-height:1.45;color:#aaa;margin-top:.4rem}
+    .engineering-timeline .timeline-detail {min-width:0}
+    .engineering-timeline .timeline-video video {display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#141414;border:1px solid #333;border-radius:4px}
+    .engineering-timeline .timeline-photos figure {display:flex;flex-direction:column;align-self:start}
+    @media(min-width:1000px){.engineering-timeline .timeline-photos {grid-template-columns:repeat(auto-fill,minmax(12rem,1fr))}}
+    @media(max-width:600px){.engineering-timeline li {grid-template-columns:minmax(0,1fr);gap:.4rem;padding-left:1.25rem}.engineering-timeline .timeline-state {display:inline;margin:0 0 0 .7rem}}
+  `;
+  document.head.append(css);
+  const make = (tag, cls, text) => {const el=document.createElement(tag);if(cls)el.className=cls;if(text)el.textContent=text;return el;};
+  const section=make('section','shell engineering-timeline');section.id='engineering-timeline';section.setAttribute('aria-labelledby','engineering-timeline-title');
+  section.append(make('span','timeline-kicker','DEVELOPMENT / ITERATION'));
+  const heading=make('h2','','Engineering timeline');heading.id='engineering-timeline-title';section.append(heading);
+  if(timelinePhotos[slug]) section.append(make('p','timeline-intro','Photos and videos are grouped by the related development milestone. Media dates are approximate where not confirmed. Select an image to view it at full size.'));
+  const labels={complete:'Completed',iteration:'Design iteration',progress:'In progress',planned:'Planned',paused:'On hold'};
+  for (const group of groups) {
+    const block=make('div','timeline-group');block.append(make('h3','',group.title),make('p','timeline-intro',group.intro));
+    const list=make('ol');
+    for(const [date,title,description,state] of group.events){
+      const item=make('li');item.dataset.state=state;
+      const when=make('div','timeline-date',date);when.append(make('span','timeline-state',labels[state]));
+      const detail=make('div','timeline-detail');detail.append(make('h4','',title),make('p','',description));
+      const photos=timelinePhotos[slug]?.[title] ?? timelinePhotos[slug]?.[date];
+      if(photos?.length){
+        const grid=make('div','timeline-photos');
+        for(const [file,caption] of photos){
+          const figure=make('figure');
+          const mediaPath = (name) => ({"arm-assembled.webp":"photos/arm-assembled.webp","arm-base-assembly.webp":"photos/arm-base-assembly.webp","arm-control-wiring.webp":"photos/arm-control-wiring.webp","arm-final.webp":"photos/arm-final.webp","arm-printed-components.webp":"photos/arm-printed-components.webp","arm-servo-installation.webp":"photos/arm-servo-installation.webp","car-v1-chassis.webp":"photos/car-v1-chassis.webp","car-v1-differential.webp":"photos/car-v1-differential.webp","car-v1-drivetrain.webp":"photos/car-v1-drivetrain.webp","car-v1-parts.webp":"photos/car-v1-parts.webp","car-v1-steering-detail.webp":"photos/car-v1-steering-detail.webp","car-v2-cad.webp":"photos/car-v2-cad.webp","car-v21-parts.webp":"photos/car-v21-parts.webp","car-v21-steering-review.webp":"photos/car-v21-steering-review.webp","development-124213.mp4":"videos/development-124213.mp4","development-124213.webp":"photos/development-124213.webp","development-124252.mp4":"videos/development-124252.mp4","development-124252.webp":"photos/development-124252.webp","development-124317.mp4":"videos/development-124317.mp4","development-124317.webp":"photos/development-124317.webp","development-124349.mp4":"videos/development-124349.mp4","development-124349.webp":"photos/development-124349.webp","development-124409.mp4":"videos/development-124409.mp4","development-124409.webp":"photos/development-124409.webp","development-124517.mp4":"videos/development-124517.mp4","development-124517.webp":"photos/development-124517.webp","development-124732.mp4":"videos/development-124732.mp4","development-124732.webp":"photos/development-124732.webp","development-124820.mp4":"videos/development-124820.mp4","development-124820.webp":"photos/development-124820.webp","development-124901.mp4":"videos/development-124901.mp4","development-124901.webp":"photos/development-124901.webp","development-124944.mp4":"videos/development-124944.mp4","development-124944.webp":"photos/development-124944.webp","development-125013.mp4":"videos/development-125013.mp4","development-125013.webp":"photos/development-125013.webp","development-125055.mp4":"videos/development-125055.mp4","development-125055.webp":"photos/development-125055.webp","development-125107.mp4":"videos/development-125107.mp4","development-125107.webp":"photos/development-125107.webp","development-125147.mp4":"videos/development-125147.mp4","development-125147.webp":"photos/development-125147.webp","development-125316.mp4":"videos/development-125316.mp4","development-125316.webp":"photos/development-125316.webp","development-125331.mp4":"videos/development-125331.mp4","development-125331.webp":"photos/development-125331.webp","development-125339.mp4":"videos/development-125339.mp4","development-125339.webp":"photos/development-125339.webp","development-125530.mp4":"videos/development-125530.mp4","development-125530.webp":"photos/development-125530.webp","development-125631.mp4":"videos/development-125631.mp4","development-125631.webp":"photos/development-125631.webp","development-125718.mp4":"videos/development-125718.mp4","development-125718.webp":"photos/development-125718.webp","development-125728.mp4":"videos/development-125728.mp4","development-125728.webp":"photos/development-125728.webp","development-125749.mp4":"videos/development-125749.mp4","development-125749.webp":"photos/development-125749.webp","dog-chassis.webp":"photos/dog-chassis.webp","dog-control-bench.webp":"photos/dog-control-bench.webp","dog-leg-assembly.webp":"photos/dog-leg-assembly.webp","dog-sensor-stack.webp":"photos/dog-sensor-stack.webp","dog-servo-wiring.webp":"photos/dog-servo-wiring.webp","dog-standing.webp":"photos/dog-standing.webp","dog-ultrasonic.webp":"photos/dog-ultrasonic.webp","dog-wired-prototype.webp":"photos/dog-wired-prototype.webp","gearbox-housing-prototype.webp":"photos/gearbox-housing-prototype.webp","gearbox-shaft-drawing.webp":"photos/gearbox-shaft-drawing.webp","gearbox-transmission-cad.webp":"photos/gearbox-transmission-cad.webp","mirage-assembled-dec.webp":"photos/mirage-assembled-dec.webp","mirage-motor-dec.webp":"photos/mirage-motor-dec.webp","mirage-parts-dec.webp":"photos/mirage-parts-dec.webp","mirage-print-dec.mp4":"videos/mirage-print-dec.mp4","mirage-print-dec.webp":"photos/mirage-print-dec.webp","mirage-wing-dec.webp":"photos/mirage-wing-dec.webp","mould-cap.webp":"photos/mould-cap.webp","mould-demoulding.webp":"photos/mould-demoulding.webp","mould-fit-check.webp":"photos/mould-fit-check.webp","mould-fitted-cap.webp":"photos/mould-fitted-cap.webp","mould-flash.webp":"photos/mould-flash.webp","mould-flow-analysis.webp":"photos/mould-flow-analysis.webp","mould-tooling.webp":"photos/mould-tooling.webp","rc-car-v2-chassis-dec.webp":"photos/rc-car-v2-chassis-dec.webp","rc-car-v2-steering-dec.webp":"photos/rc-car-v2-steering-dec.webp","warman-arduino-integration.webp":"photos/warman-arduino-integration.webp","warman-arm-assembly.webp":"photos/warman-arm-assembly.webp","warman-arm-printing.webp":"photos/warman-arm-printing.webp","warman-ball-grip-test.webp":"photos/warman-ball-grip-test.webp","warman-board-enclosure.webp":"photos/warman-board-enclosure.webp","warman-board-headers-bottom.webp":"photos/warman-board-headers-bottom.webp","warman-board-headers-top.webp":"photos/warman-board-headers-top.webp","warman-board-interconnects.webp":"photos/warman-board-interconnects.webp","warman-board-layout.webp":"photos/warman-board-layout.webp","warman-board-power-module.webp":"photos/warman-board-power-module.webp","warman-board-wiring-final.webp":"photos/warman-board-wiring-final.webp","warman-dual-arm-integrated.webp":"photos/warman-dual-arm-integrated.webp","warman-dual-arm-test.webp":"photos/warman-dual-arm-test.webp","warman-filament-setback.webp":"photos/warman-filament-setback.webp","warman-final-prototype.webp":"photos/warman-final-prototype.webp","warman-gear-mechanism.webp":"photos/warman-gear-mechanism.webp","warman-gripper-first-layer.webp":"photos/warman-gripper-first-layer.webp","warman-gripper-infill.webp":"photos/warman-gripper-infill.webp","warman-gripper-printed.webp":"photos/warman-gripper-printed.webp","warman-gripper-prototype.webp":"photos/warman-gripper-prototype.webp","warman-motor-driver-wiring.webp":"photos/warman-motor-driver-wiring.webp","warman-motor-integration.webp":"photos/warman-motor-integration.webp","warman-nozzle-setback.webp":"photos/warman-nozzle-setback.webp","warman-print-defect.webp":"photos/warman-print-defect.webp","warman-print-failure.webp":"photos/warman-print-failure.webp","warman-team.webp":"photos/warman-team.webp","development-125212.mp4":"videos/development-125212.mp4","development-125212.webp":"photos/development-125212.webp"})[name] || 'assets/'+name;
+          const url=new URL('../'+mediaPath(file),document.baseURI).href;
+          if(file.endsWith('.mp4')){
+            figure.className='timeline-video';const video=make('video');video.controls=true;video.playsInline=true;video.preload='none';video.poster=new URL('../'+mediaPath(file.replace(/\.mp4$/,'.webp')),document.baseURI).href;video.src=url;video.setAttribute('aria-label',caption);figure.append(video);
+          }else{
+            const link=make('a');link.href=url;link.target='_blank';link.rel='noopener';
+            const image=make('img');image.src=url;image.alt=caption;image.loading='lazy';image.decoding='async';link.append(image);figure.append(link);
+          }
+          figure.append(make('figcaption','',caption));grid.append(figure);
+        }
+        detail.append(grid);
+      }
+      item.append(when,detail);list.append(item);
+    }
+    block.append(list);section.append(block);
+  }
+  anchor.before(section);
+})();
