@@ -271,7 +271,7 @@
         [
           "Next",
           "Electrical and landing preparation",
-          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels. Following initial flight validation, work towards the 270 km/h design speed target. This is a goal, not a demonstrated flight speed.",
+          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels. Following initial flight validation, work towards the 120 km/h speed target for the current propeller-powered aircraft. A future design iteration will explore integrating a 70 mm electric ducted fan (EDF) and evaluating its performance. Neither the target speed nor EDF performance has been demonstrated.",
           "planned"
         ]
       ]
