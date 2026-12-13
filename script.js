@@ -163,21 +163,15 @@
       "intro": "A separate personal development effort following the Level 1 launch. The new design has not yet flown.",
       "events": [
         [
-          "Current",
-          "Mechanical design",
-          "Motor housing design remains outstanding. The proposed material approach is PETG with epoxy; this has not yet been validated.",
+          "14 December 2026",
+          "V2 development underway",
+          "Received the ESP32-CAM and other onboard electronics components. Began developing structural mounting components using a custom epoxy material, with an approximate quoted strength of 4 MPa; the strength of the finished assembly has not been validated.",
           "progress"
-        ],
-        [
-          "Current",
-          "Electronics packaging",
-          "Design an enclosure for the available ESP32-C3, MPU6050 IMU, microSD hardware and small 2S LiPo batteries.",
-          "planned"
         ],
         [
           "Next",
           "Integration and validation",
-          "Complete mechanical and electronics integration, then review and test the assembly before any flight.",
+          "Complete the outstanding development work and arrange appropriate pre-flight inspection and validation. V2 has not yet flown.",
           "planned"
         ]
       ]
@@ -275,9 +269,15 @@
           "complete"
         ],
         [
+          "14 December 2026",
+          "Development temporarily on hold",
+          "The assembled airframe remains unflown. Further progress is paused until the battery connection arrangement is resolved, the existing flight computer software is revised, and the centre of pressure (CoP) and centre of gravity (CoG) are assessed.",
+          "paused"
+        ],
+        [
           "Next",
-          "Electrical and landing preparation",
-          "Resolder the battery connector and develop a suitable landing arrangement because the aircraft has no wheels. Following initial flight validation, work towards the 120 km/h speed target for the current propeller-powered aircraft. A future design iteration will explore integrating a 70 mm electric ducted fan (EDF) and evaluating its performance. Neither the target speed nor EDF performance has been demonstrated.",
+          "Pre-flight preparation",
+          "Complete the outstanding electrical, flight-control and stability work, and develop a suitable landing arrangement before initial flight testing. The 120 km/h propeller-powered design target and future 70 mm EDF concept remain unvalidated.",
           "planned"
         ]
       ]
@@ -395,7 +395,7 @@
         [
           "December 2026",
           "V2.1 steering and vibration iteration",
-          "Following drivetrain bench tests, assembled V2.1 with a printed geartrain, rear axle, motor mount, servo steering and battery and ESC mounts. The steering underperformed; I redesigned the front steering kinematics and resolved motor vibration issues. This led to the V2.2 steering revision.",
+          "Following drivetrain bench tests, assembled V2.1 with a printed geartrain, rear axle, motor mount, servo steering and battery and ESC mounts. The steering underperformed; I redesigned the front steering kinematics and addressed the initial motor vibration issues. This led to the V2.2 steering revision.",
           "iteration"
         ],
         [
@@ -417,9 +417,15 @@
           "complete"
         ],
         [
+          "14 December 2026",
+          "V2.2 driving trials and failure analysis",
+          "Further driving trials confirmed that the car is enjoyable to drift, but the rigid PLA tyres provide insufficient traction for higher-speed driving. Persistent vibration caused nuts and screws to loosen during operation, with a steering fastener coming loose after approximately two minutes of driving.",
+          "iteration"
+        ],
+        [
           "Next",
-          "Performance validation and autonomy",
-          "Quantify speed, handling and drivetrain reliability, then develop the sensor and control architecture for autonomous driving. The 50 km/h target and autonomous driving capability have not yet been demonstrated.",
+          "Traction and mechanical reliability redesign",
+          "The next design will use TPU tyres instead of PLA and address vibration-related fastener loosening and steering reliability. Further speed and handling tests are planned before progressing to autonomous driving. The 50 km/h target has not yet been verified.",
           "planned"
         ]
       ]
