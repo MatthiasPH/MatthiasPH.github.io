@@ -102,12 +102,12 @@
 (() => {
   const sequence = [
     ['level-one-rocket', 'Level 1 Rocket Launch'],
+    ['rc-car', 'Custom RC Car'],
     ['gearbox', 'Gearbox Design'],
     ['mirage', 'Mirage Delta Canard'],
     ['warman', 'Warman Design Project'],
-    ['rc-car', 'Custom RC Car'],
-    ['injection-moulding', 'Injection Moulding & Polymer Manufacturing'],
     ['quadruped', 'Quadruped Robot — V2'],
+    ['injection-moulding', 'Injection Moulding & Polymer Manufacturing'],
     ['robotic-arm', 'Robotic Arm'],
     ['electronics', 'Modular Electronics Control Board'],
     ['pencil-plotter', 'Pencil Plotter']
