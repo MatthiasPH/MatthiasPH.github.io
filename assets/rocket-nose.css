@@ -1,0 +1,30 @@
+#nose-assembly { scroll-margin-top: calc(var(--header) + 22px); }
+.nose-switch { display: flex; border: 1px solid #414141; padding: 4px; gap: 3px; }
+#nose-assembly button { border: 0; color: var(--fg); background: transparent; cursor: pointer; font-size: 14px; padding: 9px 18px; font-weight: 600; }
+#nose-assembly button:hover { background: #303030; }
+#nose-assembly button[aria-pressed="true"] { background: var(--orange); color: #111; }
+#nose-assembly :focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.nose-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(310px, 1fr); border: 1px solid var(--line); }
+#nose-assembly .cad-stage { height: clamp(500px, 45vw, 610px); min-height: 100%; border: 0; background: radial-gradient(ellipse at 50% 45%, #2b3037, #151618 80%); }
+#nose-assembly model-viewer { position: relative; --progress-bar-color: var(--orange); }
+#nose-assembly .nose-reset, .nose-status { position: absolute; bottom: 12px; font-size: 12px; color: #ddd; background: #141414d9; padding: 7px 12px; }
+#nose-assembly .nose-reset { right: 12px; border: 1px solid #444; }
+.nose-status { left: 12px; }
+.nose-info { align-self: center; padding: clamp(22px, 3vw, 45px); }
+.nose-info h4 { text-wrap: balance; font-size: clamp(25px, 2.5vw, 36px); letter-spacing: -.05em; font-weight: 620; line-height: 1.12; margin: 14px 0; }
+.nose-info p { margin: 0; font-size: 15px; color: #bebebe; line-height: 1.7; }
+.nose-info ul { list-style: none; padding: 0; margin: 22px 0; font-size: 14px; }
+.nose-info li { display: flex; align-items: center; gap: 10px; margin-block: 6px; }
+.nose-info i { width: 9px; height: 9px; background: var(--key); flex: none; }
+.nose-files a { border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; padding: 11px 0; font-weight: 600; font-size: 14px; }
+.nose-files a:hover, .nose-files span { color: var(--orange); }
+.nose-files span { font-size: 12px; letter-spacing: 1px; }
+@media (max-width: 780px) {
+  #nose-assembly .rocket-v2-cad-heading { flex-direction: column; align-items: stretch; gap: 18px; }
+  .nose-switch button { flex: 1; }
+  .nose-layout { grid-template-columns: minmax(0, 1fr); }
+  #nose-assembly .cad-stage { min-height: 0; height: clamp(355px, 55svh, 490px); }
+  .nose-info { padding-bottom: 10px; }
+}
+.nose-jump { color: var(--fg); text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: .22em; }
+.nose-jump:hover { color: var(--orange); }

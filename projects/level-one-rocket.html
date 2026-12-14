@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080808"><meta name="description" content="A team Level 1 model rocket launch with a reported altitude of 550 m and a peak speed of Mach 0.4."><title>Level 1 Rocket Launch · Matthias Paterson-Hawes</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../styles.css?v=20261207-pager3"><script defer src="../script.js?v=20261214-media"></script><script defer src="../assets/cad-viewer.js?v=4"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="shell topbar"><a class="wordmark" href="../index.html" aria-label="Matthias home"><span class="monogram">m<span>.</span></span><span class="word-caption">MATTHIAS<br>PATERSON-HAWES</span></a><nav class="nav-desktop" aria-label="Main navigation"><a href="../index.html" class="">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html" class="">Experience</a><a href="../assets/Matthias-Paterson-Hawes-Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a><a href="../contact.html">Contact</a></nav><div class="header-right"><button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button></div></div><nav id="mobile-menu" class="nav-mobile" hidden aria-label="Mobile navigation"><a href="../index.html" class="">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html" class="">Experience</a><a href="../assets/Matthias-Paterson-Hawes-Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a><a href="../contact.html">Contact</a></nav></header><main id="main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080808"><meta name="description" content="A team Level 1 model rocket launch with a reported altitude of 550 m and a peak speed of Mach 0.4."><title>Level 1 Rocket Launch · Matthias Paterson-Hawes</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../styles.css?v=20261207-pager3"><script defer src="../script.js?v=20261214-media"></script><script defer src="../assets/cad-viewer.js?v=4"></script><link rel="stylesheet" href="../assets/rocket-nose.css"><script defer src="../assets/rocket-nose.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="shell topbar"><a class="wordmark" href="../index.html" aria-label="Matthias home"><span class="monogram">m<span>.</span></span><span class="word-caption">MATTHIAS<br>PATERSON-HAWES</span></a><nav class="nav-desktop" aria-label="Main navigation"><a href="../index.html" class="">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html" class="">Experience</a><a href="../assets/Matthias-Paterson-Hawes-Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a><a href="../contact.html">Contact</a></nav><div class="header-right"><button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button></div></div><nav id="mobile-menu" class="nav-mobile" hidden aria-label="Mobile navigation"><a href="../index.html" class="">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html" class="">Experience</a><a href="../assets/Matthias-Paterson-Hawes-Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a><a href="../contact.html">Contact</a></nav></header><main id="main">
   <div class="shell case-back"><a href="../projects.html">← All projects</a><span>01 / 10</span></div>
   <section class="shell case-header">
     <span class="eyebrow">Rocketry / Flight Test</span>
@@ -32,7 +32,7 @@
       </div>
       <span class="rocket-status">Active development</span>
     </div>
-    <p class="rocket-next-gen-intro">Building on the first launch, V2 is being developed around an <strong>I205W-14 rocket motor</strong> with a fully integrated onboard electronics package. The focus is to take the next step in performance while establishing an electronics platform for future iterations. The 3D viewer below shows the current preliminary V2 geometry.</p>
+    <p class="rocket-next-gen-intro">Building on the first launch, V2 is being developed around an <strong>I205W-14 rocket motor</strong> with a fully integrated onboard electronics package. The focus is to take the next step in performance while establishing an electronics platform for future iterations. Explore the preliminary V2 model below or <a class="nose-jump" href="#nose-assembly">see inside the nose cone</a>.</p>
     <div class="rocket-v2-specs" aria-label="V2 performance targets">
       <div class="rocket-v2-spec"><span>Target altitude</span><strong>1,150 <small>m</small></strong><em>Design goal · not yet flown</em></div>
       <div class="rocket-v2-spec"><span>Target peak speed</span><strong>Mach 0.7</strong><em>Design goal · not yet flown</em></div>
@@ -57,6 +57,44 @@
       </div>
       <div class="cad-controls"><span role="status">Loading 3D concept…</span></div>
       <p class="rocket-v2-cad-note">Preliminary exterior geometry. Onboard electronics have been acquired and structural development is underway. The assembly has not yet been validated.</p>
+    </section>
+    <section id="nose-assembly" class="cad-viewer rocket-v2-cad" aria-labelledby="nose-title">
+      <div class="rocket-v2-cad-heading">
+        <div>
+          <span class="overline">V2 · SOLIDWORKS PROTOTYPE</span>
+          <h3 id="nose-title">Inside the nose cone<span class="dot-orange">.</span></h3>
+        </div>
+        <div class="nose-switch" role="group" aria-label="Nose assembly view">
+          <button type="button" aria-pressed="true" data-view="full">Full nose</button>
+          <button type="button" aria-pressed="false" data-view="electronics">Electronics</button>
+        </div>
+      </div>
+      <div class="nose-layout">
+        <div class="cad-stage">
+          <model-viewer src="../assets/nose-full.glb" alt="Complete nose cone with a side opening for the camera"
+            camera-controls camera-orbit="14deg 83deg 110%" field-of-view="26deg" environment-image="neutral"
+            interaction-prompt="none" loading="lazy" touch-action="pan-y" tabindex="0">
+          </model-viewer>
+          <span class="nose-status" role="status">Loading 3D model…</span>
+          <button type="button" class="nose-reset" hidden>Reset view</button>
+        </div>
+        <div class="nose-info">
+          <span class="overline">Two printed parts</span>
+          <h4>One shell, one removable sled.</h4>
+          <p>The ESP32-CAM looks through a small opening in the shell. I can slide the sled out through the base to reprogram the camera or swap the battery.</p>
+          <ul>
+            <li><i style="--key:#3895ed"></i>MPU6050 motion sensor</li>
+            <li><i style="--key:#26b977"></i>MP1584EN voltage converter</li>
+            <li><i style="--key:#fe802b"></i>Retaining bands for the 2S LiPo</li>
+          </ul>
+          <div class="nose-files">
+            <a href="../assets/nose-full.glb" download>Full nose <span>GLB ↓</span></a>
+            <a href="../assets/nose-electronics.glb" download>Electronics <span>GLB ↓</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="cad-controls">Drag to rotate · Scroll or pinch to zoom</div>
+      <p class="rocket-v2-cad-note">Fit prototype. The electronics are simplified models used to check space and access.</p>
     </section>
     <div class="rocket-generation-roadmap">
       <div><span class="rocket-generation-number">01 / V1</span><h3>First flight</h3><p>Launched. Reported 550 m altitude, Mach 0.4 peak speed and stability margin of 1.8.</p></div>
