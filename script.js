@@ -251,7 +251,7 @@
           "iteration"
         ],
         [
-          "Current",
+          "7 December 2026",
           "First physical assembly",
           "Completed the first physical airframe assembly, incorporating propulsion and radio-control electronics. Flight performance has not yet been demonstrated.",
           "complete"
