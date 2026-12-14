@@ -576,3 +576,11 @@ body.minimal-homepage .site-header{flex-shrink:0}
  .experience-page .exp-entry summary{gap:12px}
  .experience-page .exp-entry>p{margin-right:0}
 }
+
+/* Keep the complete vehicle and rocket visible in the project archive, including on hover. */
+.archive-grid .project-card:is([href="projects/mirage.html"],[href="projects/rc-car.html"],[href="projects/level-one-rocket.html"]) .card-media img {
+  object-fit: contain;
+  object-position: center;
+  padding: 12px;
+  transform: none;
+}
