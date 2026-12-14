@@ -1218,7 +1218,7 @@
       clip.src='../videos/rc-car-v22-drive-dec14-2.mp4';
       clip.setAttribute('aria-label','V2.2 RC car road speed trial');
       clip.style.cssText='display:block;width:100%;height:clamp(320px,55vw,520px);object-fit:contain;background:#141414;border:1px solid var(--line)';
-      demo.append(clip,make('figcaption','','Road speed trial · 14 December 2026 · speed not measured'));
+      demo.append(clip,make('figcaption','','Road speed trial · 14 December 2026 · estimated 20 km/h (unverified)'));
       outcome.append(demo);
     }
     outcome.append(fig);
