@@ -1303,7 +1303,11 @@
       block.style.marginTop = '1rem';
       v2.append(block);
       const chapter = document.querySelector('.rocket-next-gen');
-      if (chapter) chapter.after(v2); else anchor.before(v2);
+      if (chapter) {
+        const firstCad = chapter.querySelector('.rocket-v2-cad');
+        if (firstCad) firstCad.before(v2); else chapter.append(v2);
+        v2.classList.remove('shell');
+      } else anchor.before(v2);
       heading.textContent = 'V1 engineering timeline';
     }
   }
