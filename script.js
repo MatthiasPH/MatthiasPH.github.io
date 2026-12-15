@@ -159,19 +159,31 @@
       ]
     },
     {
-      "title": "Personal rocket · second build",
-      "intro": "A separate personal development effort following the Level 1 launch. The new design has not yet flown.",
+      "title": "V2 development timeline",
+      "intro": "Personal rocket development following the Level 1 launch · December 2026. V2 has not yet flown.",
       "events": [
         [
           "14 December 2026",
-          "V2 development underway",
-          "Received the ESP32-CAM and other onboard electronics components. Began developing structural mounting components using a custom epoxy material, with an approximate quoted strength of 4 MPa; the strength of the finished assembly has not been validated.",
+          "Onboard electronics acquired",
+          "Received the ESP32-CAM and other electronics components for the second build. Early structural prototyping also began.",
+          "complete"
+        ],
+        [
+          "15 December 2026",
+          "Nose cone and electronics sled",
+          "Manufactured the printed nose cone and removable electronics sled, installed the ESP32-CAM and checked the physical fit on the existing airframe. Electrical and flight validation remain outstanding.",
+          "complete"
+        ],
+        [
+          "15 December 2026",
+          "Motor mount prototype",
+          "Produced the first physical motor mount prototype and carried out an initial fit check. Detailed design information and validation results are not yet available.",
           "progress"
         ],
         [
           "Next",
           "Integration and validation",
-          "Complete the outstanding development work and arrange appropriate pre-flight inspection and validation. V2 has not yet flown.",
+          "Complete outstanding development work and arrange appropriate pre-flight inspection and validation. V2 has not yet flown.",
           "planned"
         ]
       ]
@@ -423,9 +435,21 @@
           "iteration"
         ],
         [
+          "15 December 2026",
+          "Camera and ultrasonic sensor integration",
+          "Designed and printed a front-mounted bracket for the ESP32-CAM and ultrasonic distance sensor, then fitted the bracket and electronics to the chassis.",
+          "complete"
+        ],
+        [
+          "15 December 2026",
+          "Computer vision and distance-sensor testing",
+          "Started testing a live camera-based computer vision interface alongside ultrasonic distance readings. Autonomous driving performance has not yet been validated.",
+          "progress"
+        ],
+        [
           "Next",
-          "Traction and mechanical reliability redesign",
-          "The next design will use TPU tyres instead of PLA and address vibration-related fastener loosening and steering reliability. Further speed and handling tests are planned before progressing to autonomous driving. The 50 km/h target has not yet been verified.",
+          "Traction, reliability and sensor testing",
+          "Switch to TPU tyres, address vibration-related fastener loosening and steering reliability, and continue controlled sensor and software testing. The 50 km/h target has not yet been verified.",
           "planned"
         ]
       ]
@@ -968,15 +992,30 @@
       ]
     ],
     "Integrated vehicle bench test": [
-      ["rc-car-v22-bench-dec11.mp4", "Integrated benchtop test · 11 December 2026."]
+      [
+        "rc-car-v22-bench-dec11.mp4",
+        "Integrated benchtop test · 11 December 2026."
+      ]
     ],
     "First drift tests": [
-      ["rc-car-v22-driving-dec12.webp", "Assembled V2.2 chassis with wheels, wings, drivetrain and control electronics."],
-      ["rc-car-v22-drive-dec12-1.mp4", "Initial drift test · run 1."],
-      ["rc-car-v22-drive-dec12-2.mp4", "Initial drift test · run 2."]
+      [
+        "rc-car-v22-driving-dec12.webp",
+        "Assembled V2.2 chassis with wheels, wings, drivetrain and control electronics."
+      ],
+      [
+        "rc-car-v22-drive-dec12-1.mp4",
+        "Initial drift test · run 1."
+      ],
+      [
+        "rc-car-v22-drive-dec12-2.mp4",
+        "Initial drift test · run 2."
+      ]
     ],
     "V2.2 driving trials and failure analysis": [
-      ["rc-car-v22-drive-dec14-1.mp4", "Driveway driving and drift trial · 14 December 2026."]
+      [
+        "rc-car-v22-drive-dec14-1.mp4",
+        "Driveway driving and drift trial · 14 December 2026."
+      ]
     ],
     "V2.2 steering bench test": [
       [
@@ -986,6 +1025,34 @@
       [
         "rc-car-v22-steering.mp4",
         "Bench demonstration of the revised steering linkage."
+      ]
+    ],
+    "Camera and ultrasonic sensor integration": [
+      [
+        "photos/rc-car-sensor-bracket-dec15.webp",
+        "Printed front sensor bracket before electronics installation."
+      ],
+      [
+        "photos/rc-car-ultrasonic-fit-dec15.webp",
+        "Ultrasonic sensor fitted to the bracket."
+      ],
+      [
+        "photos/rc-car-bracket-installed-dec15.webp",
+        "Sensor bracket mounted on the front of the chassis."
+      ],
+      [
+        "photos/rc-car-sensors-overhead-dec15.webp",
+        "Assembled vehicle with prototype sensor wiring."
+      ],
+      [
+        "videos/rc-car-sensor-bracket-demo-dec15.mp4",
+        "Sensor bracket and electronics demonstration."
+      ]
+    ],
+    "Computer vision and distance-sensor testing": [
+      [
+        "videos/rc-car-vision-preview-dec15.mp4",
+        "Early live computer vision and distance-sensor preview."
       ]
     ]
   },
@@ -1079,7 +1146,10 @@
       ]
     ],
     "Flaperon installation and movement check": [
-      ["mirage-assembled-dec12.webp", "Installed flaperons and wing-mounted servos; movement checked on the ground."]
+      [
+        "mirage-assembled-dec12.webp",
+        "Installed flaperons and wing-mounted servos; movement checked on the ground."
+      ]
     ],
     "Aerodynamic design validation — CFD": [
       [
@@ -1097,13 +1167,40 @@
     ]
   },
   "level-one-rocket": {
-    "V2 development underway": [
-      ["rocket-v2-esp32-cam-dec14.webp", "ESP32-CAM camera-equipped microcontroller board acquired for the V2 electronics development · 14 December 2026."]
-    ],
     "1 November 2026": [
       [
         "rocket-on-rail.webp",
         "Original rocket on the launch rail before flight."
+      ]
+    ],
+    "Onboard electronics acquired": [
+      [
+        "rocket-v2-esp32-cam-dec14.webp",
+        "ESP32-CAM acquired for the V2 electronics development · 14 December 2026."
+      ]
+    ],
+    "Nose cone and electronics sled": [
+      [
+        "photos/rocket-v2-sled-dec15.webp",
+        "Removable electronics sled with ESP32-CAM installed."
+      ],
+      [
+        "photos/rocket-v2-nose-dec15.webp",
+        "Printed nose cone with side camera opening."
+      ],
+      [
+        "photos/rocket-v2-nose-fit-dec15.webp",
+        "Initial nose cone fit on the existing airframe."
+      ]
+    ],
+    "Motor mount prototype": [
+      [
+        "photos/rocket-v2-motor-mount-dec15.webp",
+        "Physical motor mount prototype."
+      ],
+      [
+        "photos/rocket-v2-motor-fit-dec15.webp",
+        "Initial fit check."
       ]
     ]
   },
@@ -1169,10 +1266,10 @@
         const grid=make('div','timeline-photos');
         for(const [file,caption] of photos){
           const figure=make('figure');
-          const mediaPath = (name) => ({"rc-car-v22-drive-dec14-1.mp4":"videos/rc-car-v22-drive-dec14-1.mp4","rc-car-v22-drive-dec14-1.webp":"photos/rc-car-v22-drive-dec14-1.webp","rocket-v2-esp32-cam-dec14.webp":"photos/rocket-v2-esp32-cam-dec14.webp","rc-car-v22-drive-dec14-2.mp4":"videos/rc-car-v22-drive-dec14-2.mp4","rc-car-v22-drive-dec14-2.webp":"photos/rc-car-v22-drive-dec14-2.webp","rc-car-v22-driving-dec12.webp":"photos/rc-car-v22-driving-dec12.webp","rc-car-v22-bench-dec11.mp4":"videos/rc-car-v22-bench-dec11.mp4","rc-car-v22-drive-dec12-1.mp4":"videos/rc-car-v22-drive-dec12-1.mp4","rc-car-v22-drive-dec12-2.mp4":"videos/rc-car-v22-drive-dec12-2.mp4","mirage-assembled-dec12.webp":"photos/mirage-assembled-dec12.webp","mirage-cfd-10deg-bottom.webp":"photos/mirage-cfd-10deg-bottom.webp","mirage-cfd-10deg-back.webp":"photos/mirage-cfd-10deg-back.webp","mirage-cfd-10deg-side.webp":"photos/mirage-cfd-10deg-side.webp","rc-car-v22-steering.webp":"photos/rc-car-v22-steering.webp","rc-car-v22-steering.mp4":"videos/rc-car-v22-steering.mp4","arm-assembled.webp":"photos/arm-assembled.webp","arm-base-assembly.webp":"photos/arm-base-assembly.webp","arm-control-wiring.webp":"photos/arm-control-wiring.webp","arm-final.webp":"photos/arm-final.webp","arm-printed-components.webp":"photos/arm-printed-components.webp","arm-servo-installation.webp":"photos/arm-servo-installation.webp","car-v1-chassis.webp":"photos/car-v1-chassis.webp","car-v1-differential.webp":"photos/car-v1-differential.webp","car-v1-drivetrain.webp":"photos/car-v1-drivetrain.webp","car-v1-parts.webp":"photos/car-v1-parts.webp","car-v1-steering-detail.webp":"photos/car-v1-steering-detail.webp","car-v2-cad.webp":"photos/car-v2-cad.webp","car-v21-parts.webp":"photos/car-v21-parts.webp","car-v21-steering-review.webp":"photos/car-v21-steering-review.webp","development-124213.mp4":"videos/development-124213.mp4","development-124213.webp":"photos/development-124213.webp","development-124252.mp4":"videos/development-124252.mp4","development-124252.webp":"photos/development-124252.webp","development-124317.mp4":"videos/development-124317.mp4","development-124317.webp":"photos/development-124317.webp","development-124349.mp4":"videos/development-124349.mp4","development-124349.webp":"photos/development-124349.webp","development-124409.mp4":"videos/development-124409.mp4","development-124409.webp":"photos/development-124409.webp","development-124517.mp4":"videos/development-124517.mp4","development-124517.webp":"photos/development-124517.webp","development-124732.mp4":"videos/development-124732.mp4","development-124732.webp":"photos/development-124732.webp","development-124820.mp4":"videos/development-124820.mp4","development-124820.webp":"photos/development-124820.webp","development-124901.mp4":"videos/development-124901.mp4","development-124901.webp":"photos/development-124901.webp","development-124944.mp4":"videos/development-124944.mp4","development-124944.webp":"photos/development-124944.webp","development-125013.mp4":"videos/development-125013.mp4","development-125013.webp":"photos/development-125013.webp","development-125055.mp4":"videos/development-125055.mp4","development-125055.webp":"photos/development-125055.webp","development-125107.mp4":"videos/development-125107.mp4","development-125107.webp":"photos/development-125107.webp","development-125147.mp4":"videos/development-125147.mp4","development-125147.webp":"photos/development-125147.webp","development-125316.mp4":"videos/development-125316.mp4","development-125316.webp":"photos/development-125316.webp","development-125331.mp4":"videos/development-125331.mp4","development-125331.webp":"photos/development-125331.webp","development-125339.mp4":"videos/development-125339.mp4","development-125339.webp":"photos/development-125339.webp","development-125530.mp4":"videos/development-125530.mp4","development-125530.webp":"photos/development-125530.webp","development-125631.mp4":"videos/development-125631.mp4","development-125631.webp":"photos/development-125631.webp","development-125718.mp4":"videos/development-125718.mp4","development-125718.webp":"photos/development-125718.webp","development-125728.mp4":"videos/development-125728.mp4","development-125728.webp":"photos/development-125728.webp","development-125749.mp4":"videos/development-125749.mp4","development-125749.webp":"photos/development-125749.webp","dog-chassis.webp":"photos/dog-chassis.webp","dog-control-bench.webp":"photos/dog-control-bench.webp","dog-leg-assembly.webp":"photos/dog-leg-assembly.webp","dog-sensor-stack.webp":"photos/dog-sensor-stack.webp","dog-servo-wiring.webp":"photos/dog-servo-wiring.webp","dog-standing.webp":"photos/dog-standing.webp","dog-ultrasonic.webp":"photos/dog-ultrasonic.webp","dog-wired-prototype.webp":"photos/dog-wired-prototype.webp","gearbox-housing-prototype.webp":"photos/gearbox-housing-prototype.webp","gearbox-shaft-drawing.webp":"photos/gearbox-shaft-drawing.webp","gearbox-transmission-cad.webp":"photos/gearbox-transmission-cad.webp","mirage-assembled-dec.webp":"photos/mirage-assembled-dec.webp","mirage-motor-dec.webp":"photos/mirage-motor-dec.webp","mirage-parts-dec.webp":"photos/mirage-parts-dec.webp","mirage-print-dec.mp4":"videos/mirage-print-dec.mp4","mirage-print-dec.webp":"photos/mirage-print-dec.webp","mirage-wing-dec.webp":"photos/mirage-wing-dec.webp","mould-cap.webp":"photos/mould-cap.webp","mould-demoulding.webp":"photos/mould-demoulding.webp","mould-fit-check.webp":"photos/mould-fit-check.webp","mould-fitted-cap.webp":"photos/mould-fitted-cap.webp","mould-flash.webp":"photos/mould-flash.webp","mould-flow-analysis.webp":"photos/mould-flow-analysis.webp","mould-tooling.webp":"photos/mould-tooling.webp","rc-car-v2-chassis-dec.webp":"photos/rc-car-v2-chassis-dec.webp","rc-car-v2-steering-dec.webp":"photos/rc-car-v2-steering-dec.webp","warman-arduino-integration.webp":"photos/warman-arduino-integration.webp","warman-arm-assembly.webp":"photos/warman-arm-assembly.webp","warman-arm-printing.webp":"photos/warman-arm-printing.webp","warman-ball-grip-test.webp":"photos/warman-ball-grip-test.webp","warman-board-enclosure.webp":"photos/warman-board-enclosure.webp","warman-board-headers-bottom.webp":"photos/warman-board-headers-bottom.webp","warman-board-headers-top.webp":"photos/warman-board-headers-top.webp","warman-board-interconnects.webp":"photos/warman-board-interconnects.webp","warman-board-layout.webp":"photos/warman-board-layout.webp","warman-board-power-module.webp":"photos/warman-board-power-module.webp","warman-board-wiring-final.webp":"photos/warman-board-wiring-final.webp","warman-dual-arm-integrated.webp":"photos/warman-dual-arm-integrated.webp","warman-dual-arm-test.webp":"photos/warman-dual-arm-test.webp","warman-filament-setback.webp":"photos/warman-filament-setback.webp","warman-final-prototype.webp":"photos/warman-final-prototype.webp","warman-gear-mechanism.webp":"photos/warman-gear-mechanism.webp","warman-gripper-first-layer.webp":"photos/warman-gripper-first-layer.webp","warman-gripper-infill.webp":"photos/warman-gripper-infill.webp","warman-gripper-printed.webp":"photos/warman-gripper-printed.webp","warman-gripper-prototype.webp":"photos/warman-gripper-prototype.webp","warman-motor-driver-wiring.webp":"photos/warman-motor-driver-wiring.webp","warman-motor-integration.webp":"photos/warman-motor-integration.webp","warman-nozzle-setback.webp":"photos/warman-nozzle-setback.webp","warman-print-defect.webp":"photos/warman-print-defect.webp","warman-print-failure.webp":"photos/warman-print-failure.webp","warman-team.webp":"photos/warman-team.webp","development-125212.mp4":"videos/development-125212.mp4","development-125212.webp":"photos/development-125212.webp"})[name] || 'assets/'+name;
+          const mediaPath = (name) => name.includes('/') ? name : ({"rc-car-v22-drive-dec14-1.mp4":"videos/rc-car-v22-drive-dec14-1.mp4","rc-car-v22-drive-dec14-1.webp":"photos/rc-car-v22-drive-dec14-1.webp","rocket-v2-esp32-cam-dec14.webp":"photos/rocket-v2-esp32-cam-dec14.webp","rc-car-v22-drive-dec14-2.mp4":"videos/rc-car-v22-drive-dec14-2.mp4","rc-car-v22-drive-dec14-2.webp":"photos/rc-car-v22-drive-dec14-2.webp","rc-car-v22-driving-dec12.webp":"photos/rc-car-v22-driving-dec12.webp","rc-car-v22-bench-dec11.mp4":"videos/rc-car-v22-bench-dec11.mp4","rc-car-v22-drive-dec12-1.mp4":"videos/rc-car-v22-drive-dec12-1.mp4","rc-car-v22-drive-dec12-2.mp4":"videos/rc-car-v22-drive-dec12-2.mp4","mirage-assembled-dec12.webp":"photos/mirage-assembled-dec12.webp","mirage-cfd-10deg-bottom.webp":"photos/mirage-cfd-10deg-bottom.webp","mirage-cfd-10deg-back.webp":"photos/mirage-cfd-10deg-back.webp","mirage-cfd-10deg-side.webp":"photos/mirage-cfd-10deg-side.webp","rc-car-v22-steering.webp":"photos/rc-car-v22-steering.webp","rc-car-v22-steering.mp4":"videos/rc-car-v22-steering.mp4","arm-assembled.webp":"photos/arm-assembled.webp","arm-base-assembly.webp":"photos/arm-base-assembly.webp","arm-control-wiring.webp":"photos/arm-control-wiring.webp","arm-final.webp":"photos/arm-final.webp","arm-printed-components.webp":"photos/arm-printed-components.webp","arm-servo-installation.webp":"photos/arm-servo-installation.webp","car-v1-chassis.webp":"photos/car-v1-chassis.webp","car-v1-differential.webp":"photos/car-v1-differential.webp","car-v1-drivetrain.webp":"photos/car-v1-drivetrain.webp","car-v1-parts.webp":"photos/car-v1-parts.webp","car-v1-steering-detail.webp":"photos/car-v1-steering-detail.webp","car-v2-cad.webp":"photos/car-v2-cad.webp","car-v21-parts.webp":"photos/car-v21-parts.webp","car-v21-steering-review.webp":"photos/car-v21-steering-review.webp","development-124213.mp4":"videos/development-124213.mp4","development-124213.webp":"photos/development-124213.webp","development-124252.mp4":"videos/development-124252.mp4","development-124252.webp":"photos/development-124252.webp","development-124317.mp4":"videos/development-124317.mp4","development-124317.webp":"photos/development-124317.webp","development-124349.mp4":"videos/development-124349.mp4","development-124349.webp":"photos/development-124349.webp","development-124409.mp4":"videos/development-124409.mp4","development-124409.webp":"photos/development-124409.webp","development-124517.mp4":"videos/development-124517.mp4","development-124517.webp":"photos/development-124517.webp","development-124732.mp4":"videos/development-124732.mp4","development-124732.webp":"photos/development-124732.webp","development-124820.mp4":"videos/development-124820.mp4","development-124820.webp":"photos/development-124820.webp","development-124901.mp4":"videos/development-124901.mp4","development-124901.webp":"photos/development-124901.webp","development-124944.mp4":"videos/development-124944.mp4","development-124944.webp":"photos/development-124944.webp","development-125013.mp4":"videos/development-125013.mp4","development-125013.webp":"photos/development-125013.webp","development-125055.mp4":"videos/development-125055.mp4","development-125055.webp":"photos/development-125055.webp","development-125107.mp4":"videos/development-125107.mp4","development-125107.webp":"photos/development-125107.webp","development-125147.mp4":"videos/development-125147.mp4","development-125147.webp":"photos/development-125147.webp","development-125316.mp4":"videos/development-125316.mp4","development-125316.webp":"photos/development-125316.webp","development-125331.mp4":"videos/development-125331.mp4","development-125331.webp":"photos/development-125331.webp","development-125339.mp4":"videos/development-125339.mp4","development-125339.webp":"photos/development-125339.webp","development-125530.mp4":"videos/development-125530.mp4","development-125530.webp":"photos/development-125530.webp","development-125631.mp4":"videos/development-125631.mp4","development-125631.webp":"photos/development-125631.webp","development-125718.mp4":"videos/development-125718.mp4","development-125718.webp":"photos/development-125718.webp","development-125728.mp4":"videos/development-125728.mp4","development-125728.webp":"photos/development-125728.webp","development-125749.mp4":"videos/development-125749.mp4","development-125749.webp":"photos/development-125749.webp","dog-chassis.webp":"photos/dog-chassis.webp","dog-control-bench.webp":"photos/dog-control-bench.webp","dog-leg-assembly.webp":"photos/dog-leg-assembly.webp","dog-sensor-stack.webp":"photos/dog-sensor-stack.webp","dog-servo-wiring.webp":"photos/dog-servo-wiring.webp","dog-standing.webp":"photos/dog-standing.webp","dog-ultrasonic.webp":"photos/dog-ultrasonic.webp","dog-wired-prototype.webp":"photos/dog-wired-prototype.webp","gearbox-housing-prototype.webp":"photos/gearbox-housing-prototype.webp","gearbox-shaft-drawing.webp":"photos/gearbox-shaft-drawing.webp","gearbox-transmission-cad.webp":"photos/gearbox-transmission-cad.webp","mirage-assembled-dec.webp":"photos/mirage-assembled-dec.webp","mirage-motor-dec.webp":"photos/mirage-motor-dec.webp","mirage-parts-dec.webp":"photos/mirage-parts-dec.webp","mirage-print-dec.mp4":"videos/mirage-print-dec.mp4","mirage-print-dec.webp":"photos/mirage-print-dec.webp","mirage-wing-dec.webp":"photos/mirage-wing-dec.webp","mould-cap.webp":"photos/mould-cap.webp","mould-demoulding.webp":"photos/mould-demoulding.webp","mould-fit-check.webp":"photos/mould-fit-check.webp","mould-fitted-cap.webp":"photos/mould-fitted-cap.webp","mould-flash.webp":"photos/mould-flash.webp","mould-flow-analysis.webp":"photos/mould-flow-analysis.webp","mould-tooling.webp":"photos/mould-tooling.webp","rc-car-v2-chassis-dec.webp":"photos/rc-car-v2-chassis-dec.webp","rc-car-v2-steering-dec.webp":"photos/rc-car-v2-steering-dec.webp","warman-arduino-integration.webp":"photos/warman-arduino-integration.webp","warman-arm-assembly.webp":"photos/warman-arm-assembly.webp","warman-arm-printing.webp":"photos/warman-arm-printing.webp","warman-ball-grip-test.webp":"photos/warman-ball-grip-test.webp","warman-board-enclosure.webp":"photos/warman-board-enclosure.webp","warman-board-headers-bottom.webp":"photos/warman-board-headers-bottom.webp","warman-board-headers-top.webp":"photos/warman-board-headers-top.webp","warman-board-interconnects.webp":"photos/warman-board-interconnects.webp","warman-board-layout.webp":"photos/warman-board-layout.webp","warman-board-power-module.webp":"photos/warman-board-power-module.webp","warman-board-wiring-final.webp":"photos/warman-board-wiring-final.webp","warman-dual-arm-integrated.webp":"photos/warman-dual-arm-integrated.webp","warman-dual-arm-test.webp":"photos/warman-dual-arm-test.webp","warman-filament-setback.webp":"photos/warman-filament-setback.webp","warman-final-prototype.webp":"photos/warman-final-prototype.webp","warman-gear-mechanism.webp":"photos/warman-gear-mechanism.webp","warman-gripper-first-layer.webp":"photos/warman-gripper-first-layer.webp","warman-gripper-infill.webp":"photos/warman-gripper-infill.webp","warman-gripper-printed.webp":"photos/warman-gripper-printed.webp","warman-gripper-prototype.webp":"photos/warman-gripper-prototype.webp","warman-motor-driver-wiring.webp":"photos/warman-motor-driver-wiring.webp","warman-motor-integration.webp":"photos/warman-motor-integration.webp","warman-nozzle-setback.webp":"photos/warman-nozzle-setback.webp","warman-print-defect.webp":"photos/warman-print-defect.webp","warman-print-failure.webp":"photos/warman-print-failure.webp","warman-team.webp":"photos/warman-team.webp","development-125212.mp4":"videos/development-125212.mp4","development-125212.webp":"photos/development-125212.webp"})[name] || 'assets/'+name;
           const url=new URL('../'+mediaPath(file),document.baseURI).href;
           if(file.endsWith('.mp4')){
-            figure.className='timeline-video';const video=make('video');video.controls=true;video.playsInline=true;video.preload='none';if(!/^rc-car-v22-(?:drive-dec12|bench-dec11)/.test(file)) video.poster=new URL('../'+mediaPath(file.replace(/\.mp4$/,'.webp')),document.baseURI).href;video.src=url;video.setAttribute('aria-label',caption);figure.append(video);
+            figure.className='timeline-video';const video=make('video');video.controls=true;video.playsInline=true;video.preload='none';if(!/^rc-car-v22-(?:drive-dec12|bench-dec11)/.test(file) && !file.includes('dec15')) video.poster=new URL('../'+mediaPath(file.replace(/\.mp4$/,'.webp')),document.baseURI).href;video.src=url;video.setAttribute('aria-label',caption);figure.append(video);
           }else{
             const link=make('a');link.href=url;link.target='_blank';link.rel='noopener';
             const image=make('img');image.src=url;image.alt=caption;image.loading='lazy';image.decoding='async';link.append(image);figure.append(link);
@@ -1189,6 +1286,26 @@
       item.append(when,detail);list.append(item);
     }
     block.append(list);section.append(block);
+  }
+  // Give the personal V2 build its own timeline beside the V2 design chapter.
+  if (slug === 'level-one-rocket') {
+    const blocks = section.querySelectorAll('.timeline-group');
+    if (blocks.length > 1) {
+      const v2 = make('section','shell engineering-timeline');
+      v2.id = 'rocket-v2-timeline';
+      v2.setAttribute('aria-labelledby','rocket-v2-timeline-title');
+      v2.append(make('span','timeline-kicker','V2 / DEVELOPMENT'));
+      const h = make('h2','','V2 development timeline');
+      h.id = 'rocket-v2-timeline-title';
+      v2.append(h);
+      const block = blocks[1];
+      block.querySelector('h3')?.remove();
+      block.style.marginTop = '1rem';
+      v2.append(block);
+      const chapter = document.querySelector('.rocket-next-gen');
+      if (chapter) chapter.after(v2); else anchor.before(v2);
+      heading.textContent = 'V1 engineering timeline';
+    }
   }
   // Show the physical outcome first, then the chronological engineering record.
   const main = document.getElementById('main');
